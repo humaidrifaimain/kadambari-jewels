@@ -125,7 +125,20 @@ export function HomeShowcase({ kind, items, initialIndex = 0 }: ShowcaseProps) {
 
       <div className="home-showcase__footer">
         <div className="home-showcase__caption" aria-live="polite" aria-atomic="true">
-          <span key={position}>{active.title}</span>
+          <span key={position}>
+            {(() => {
+              const parts = active.title.split(" ");
+              if (parts.length <= 1) {
+                return <span className="text-[#D4C08B]">{active.title}</span>;
+              }
+              return (
+                <>
+                  <span className="text-[#D4C08B]">{parts[0]}</span>{" "}
+                  {parts.slice(1).join(" ")}
+                </>
+              );
+            })()}
+          </span>
         </div>
         <div className="home-showcase__controls">
           <button type="button" aria-label={"Previous " + kind} onClick={() => move(-1)} disabled={count < 2}>‹</button>

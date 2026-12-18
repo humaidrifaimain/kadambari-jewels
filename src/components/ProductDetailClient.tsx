@@ -62,7 +62,7 @@ export function ProductDetailClient({
 
         {/* Right: Metadata, CTAs, Policies, Specifications */}
         <div className="md:col-span-6">
-          <span className="inline-block rounded-full border border-[#FFFFFF]/35 px-3.5 py-1 text-[8px] tracking-[0.16em] text-[#FFFFFF]/90 uppercase">
+          <span className="inline-block rounded-full border border-[#D4C08B]/60 px-3.5 py-1 text-[8px] tracking-[0.16em] text-[#D4C08B] uppercase">
             {product.sold ? "SOLD · ARCHIVE PIECE" : "ONE OF A KIND"}
           </span>
 
@@ -102,7 +102,7 @@ export function ProductDetailClient({
               href={whatsappHref}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex flex-1 items-center justify-center rounded-full border border-[#FFFFFF]/40 px-6 py-2.5 text-[9px] tracking-[0.18em] text-[#FFFFFF] uppercase transition-[border-color,background-color,transform] duration-150 ease-[cubic-bezier(0.23,1,0.32,1)] hover:border-[#FFFFFF] hover:bg-[#FFFFFF]/10 active:scale-[0.98]"
+              className="inline-flex flex-1 items-center justify-center rounded-full border border-[#D4C08B]/70 px-6 py-2.5 text-[9px] tracking-[0.18em] text-[#D4C08B] uppercase transition-[border-color,background-color,color,transform] duration-150 ease-[cubic-bezier(0.23,1,0.32,1)] hover:border-[#D4C08B] hover:bg-[#D4C08B] hover:text-[#070707] active:scale-[0.98]"
             >
               INQUIRE ON WHATSAPP
             </a>
@@ -175,8 +175,8 @@ export function ProductDetailClient({
           </ul>
 
           {/* Specifications Table (Metafields) */}
-          <div className="mt-8 border border-[#C4C5CB]/25 text-[10px]">
-            <div className="grid grid-cols-1 divide-y divide-[#C4C5CB]/25 sm:grid-cols-2 sm:divide-x sm:divide-y-0">
+          <div className="mt-8 border border-[#C4C5CB]/35 text-[10px]">
+            <div className="grid grid-cols-1 divide-y divide-[#C4C5CB]/35 sm:grid-cols-2 sm:divide-x sm:divide-y-0">
               <div className="p-3.5">
                 <span className="block text-[9px] text-[#C4C5CB]">Origin</span>
                 <span className="mt-1 block text-[#FFFFFF]">
@@ -193,7 +193,7 @@ export function ProductDetailClient({
               </div>
             </div>
 
-            <div className="grid grid-cols-1 divide-y divide-[#C4C5CB]/25 border-t border-[#C4C5CB]/25 sm:grid-cols-2 sm:divide-x sm:divide-y-0">
+            <div className="grid grid-cols-1 divide-y divide-[#C4C5CB]/35 border-t border-[#C4C5CB]/35 sm:grid-cols-2 sm:divide-x sm:divide-y-0">
               <div className="p-3.5">
                 <span className="block text-[9px] text-[#C4C5CB]">
                   Dimensions
@@ -210,7 +210,7 @@ export function ProductDetailClient({
               </div>
             </div>
 
-            <div className="border-t border-[#C4C5CB]/25 p-3.5">
+            <div className="border-t border-[#C4C5CB]/35 p-3.5">
               <span className="block text-[9px] text-[#C4C5CB]">Condition</span>
               <span className="mt-1 block text-[#FFFFFF]">
                 {product.specs.condition}

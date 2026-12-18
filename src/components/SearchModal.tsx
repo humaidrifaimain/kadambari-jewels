@@ -77,7 +77,7 @@ export function SearchModal() {
                   <p className="truncate text-[10px] text-[#C4C5CB]">
                     {product.subtitle}
                   </p>
-                  <p className="mt-0.5 text-[10px] text-[#FFFFFF]">
+                  <p className="mt-0.5 text-[10px] text-[#D4C08B]">
                     {product.sold ? "SOLD" : formatPrice(product.priceUsd, true)}
                   </p>
                 </div>

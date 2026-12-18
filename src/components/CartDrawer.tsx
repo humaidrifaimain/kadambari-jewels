@@ -114,7 +114,7 @@ export function CartDrawer() {
                         </p>
                       </div>
                       <div className="flex items-center justify-between gap-2">
-                        <span className="whitespace-nowrap text-xs text-[#FFFFFF]">
+                        <span className="whitespace-nowrap text-xs text-[#D4C08B]">
                           {formatPrice(product.priceUsd, true)}
                         </span>
                         <button
@@ -138,7 +138,7 @@ export function CartDrawer() {
                 <span className="tracking-[0.14em] text-[#C4C5CB] uppercase">
                   Estimated subtotal
                 </span>
-                <span className="whitespace-nowrap font-medium text-[#FFFFFF]">
+                <span className="whitespace-nowrap font-medium text-[#D4C08B]">
                   {formatPrice(subtotalUsd, true)}
                 </span>
               </div>

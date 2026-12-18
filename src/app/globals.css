@@ -660,6 +660,7 @@ html:has(dialog[open]) { overflow: hidden; }
   position: absolute;
   inset: 0;
   background: var(--bg-surface);
+  border: 1px solid rgba(196, 197, 203, 0.22);
   overflow: hidden;
 }
 .home-showcase__art img {
@@ -686,6 +687,7 @@ html:has(dialog[open]) { overflow: hidden; }
   min-height: 2.7em;
   padding-inline: 20px;
   color: var(--text-primary);
+  font-family: var(--font-buenard), "Buenard", Georgia, serif;
   font-size: clamp(12px, 1.4vw, 19px);
   letter-spacing: 0.13em;
   line-height: 1.35;

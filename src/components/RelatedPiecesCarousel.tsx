@@ -130,7 +130,7 @@ export function RelatedPiecesCarousel({
 
       <Link
         href={`/collections/${collectionSlug}`}
-        className="mt-6 inline-block rounded-full border border-[#FFFFFF]/35 px-6 py-1.5 text-[9px] tracking-[0.16em] text-[#FFFFFF]/90 uppercase transition-[border-color,background-color,color,transform] duration-200 ease-[cubic-bezier(0.23,1,0.32,1)] hover:border-[#FFFFFF] hover:bg-[#FFFFFF] hover:text-[#070707] active:scale-[0.98]"
+        className="mt-6 inline-block rounded-full border border-[#D4C08B]/70 px-6 py-1.5 text-[9px] tracking-[0.16em] text-[#D4C08B] uppercase transition-[border-color,background-color,color,transform] duration-200 ease-[cubic-bezier(0.23,1,0.32,1)] hover:border-[#D4C08B] hover:bg-[#D4C08B] hover:text-[#070707] active:scale-[0.98]"
       >
         VIEW COLLECTION
       </Link>

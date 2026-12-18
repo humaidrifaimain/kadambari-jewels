@@ -26,12 +26,12 @@ export function Header({ variant = "default" }: HeaderProps) {
   const navLinkClass = (active: boolean) =>
     `border-b pb-1 text-[11px] tracking-[0.04em] transition-colors ${
       active
-        ? "border-[#FFFFFF] text-[#FFFFFF]"
-        : "border-transparent text-[#FFFFFF]/85 hover:text-[#FFFFFF]"
+        ? "border-[#D4C08B] text-[#D4C08B]"
+        : "border-transparent text-[#FFFFFF]/85 hover:text-[#D4C08B]"
     }`;
 
   return (
-    <header className="sticky top-0 z-40 w-full border-b border-[#C4C5CB]/20 bg-[#070707]">
+    <header className="sticky top-0 z-40 w-full border-b border-[#C4C5CB]/30 bg-[#070707]">
       <div className="mx-auto flex h-14 max-w-[1440px] items-center justify-between px-5 md:px-10">
         {/* Mobile Layout */}
         {isDetail ? (

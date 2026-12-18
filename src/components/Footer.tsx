@@ -29,7 +29,7 @@ export function Footer() {
   };
 
   return (
-    <footer className="w-full border-t border-[#C4C5CB]/20 bg-[#070707] py-12 md:py-16">
+    <footer className="w-full border-t border-[#C4C5CB]/30 bg-[#070707] py-12 md:py-16">
       <div className="footer-composition mx-auto grid max-w-[1440px] items-center gap-x-5 gap-y-9 px-6 md:gap-x-12 md:px-10">
         {/* Navigation links */}
         <div className="footer-directory">
@@ -105,7 +105,7 @@ export function Footer() {
             <p className="mb-2 text-[9px] tracking-[0.14em] text-[#C4C5CB]/85 uppercase">
               Email newsletter sign-up
             </p>
-            <div className="flex items-center border-b border-white/25 pb-1.5 transition-colors focus-within:border-[#FFFFFF]/70">
+            <div className="flex items-center border-b border-[#C4C5CB]/40 pb-1.5 transition-colors focus-within:border-[#D4C08B]">
               <input
                 type="email"
                 aria-label="Email address"
@@ -121,7 +121,7 @@ export function Footer() {
               <button
                 type="submit"
                 aria-label="Subscribe to newsletter"
-                className="ml-2 text-xs text-[#FFFFFF]/80 transition-colors hover:text-[#D4C08B] active:scale-95"
+                className="ml-2 text-xs text-[#D4C08B] transition-colors hover:text-[#FFFFFF] active:scale-95"
               >
                 →
               </button>

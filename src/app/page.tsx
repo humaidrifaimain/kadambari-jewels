@@ -24,8 +24,8 @@ export default function HomePage() {
           <div className="absolute inset-0 bg-[#070707]/45" />
           <div className="relative z-10 mx-auto flex h-full max-w-[1200px] items-center justify-end px-6 text-left md:px-12">
             <p className="max-w-[200px] text-[11px] md:max-w-[430px] font-light leading-[1.65] tracking-[0.12em] text-[#FFFFFF] uppercase sm:text-[14px] md:text-[16px]">
-              PRESERVING THE ETERNAL BEAUTY OF ANTIQUITY THROUGH ONE-OF-A-KIND
-              HEIRLOOM JEWELRY AND ADORNMENT.
+              PRESERVING THE <span className="text-[#D4C08B]">ETERNAL BEAUTY</span> OF ANTIQUITY THROUGH{" "}
+              <span className="text-[#D4C08B]">ONE-OF-A-KIND</span> HEIRLOOM JEWELRY AND ADORNMENT.
             </p>
           </div>
         </section>
@@ -43,8 +43,8 @@ export default function HomePage() {
             <span className="font-script mr-1.5 text-[30px] leading-none normal-case text-[#D4C08B] sm:text-[36px] md:text-[42px]">
               The
             </span>
-            ART OF HEIRLOOM ADORNMENT, CURATED ACROSS 30 ONE-OF-A-KIND
-            PIECES, IS ONE OF THE MOST ENDURING FORMS OF
+            ART OF <span className="text-[#D4C08B]">HEIRLOOM ADORNMENT</span>, CURATED ACROSS{" "}
+            <span className="text-[#D4C08B]">30 ONE-OF-A-KIND PIECES</span>, IS ONE OF THE MOST ENDURING FORMS OF
             <span className="font-script ml-1.5 text-[30px] leading-none normal-case text-[#D4C08B] sm:text-[36px] md:text-[42px]">
               craft.
             </span>
