@@ -19,7 +19,7 @@ export default function HomePage() {
           <img
             src="/images/banner-home-option-1.png"
             alt="A Treasured Past, Reborn — Kadambari antique heirloom necklaces"
-            className="mx-auto block h-auto max-h-[420px] w-full object-cover object-center"
+            className="mx-auto block h-auto w-full max-w-[1440px] object-contain"
           />
         </section>
 
