@@ -58,9 +58,17 @@ export function Footer() {
 
         <Link
           href="/"
-          className="footer-wordmark text-[32px] font-normal leading-none tracking-[0.04em] text-[#7D7871] uppercase transition-colors hover:text-[#A8A29A] md:text-[42px]"
+          aria-label="Kadambari home"
+          className="footer-wordmark inline-flex items-center opacity-85 transition-opacity hover:opacity-100"
         >
-          KADAMBARI.
+          <img
+            src="/images/kadambari-logo.png"
+            alt="Kadambari"
+            width={689}
+            height={302}
+            loading="lazy"
+            className="h-14 w-auto object-contain md:h-20"
+          />
         </Link>
 
         {/* Right column: Contact us + Newsletter */}

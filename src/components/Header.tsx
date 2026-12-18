@@ -58,9 +58,16 @@ export function Header({ variant = "default" }: HeaderProps) {
             </button>
             <Link
               href="/"
-              className="text-[13px] font-medium tracking-[0.2em] text-[#F2EFE9] uppercase md:hidden"
+              aria-label="Kadambari home"
+              className="inline-flex items-center md:hidden"
             >
-              KADAMBARI.
+              <img
+                src="/images/kadambari-logo.png"
+                alt="Kadambari"
+                width={689}
+                height={302}
+                className="h-9 w-auto object-contain"
+              />
             </Link>
             <div className="w-8 md:hidden" aria-hidden="true" />
           </>
@@ -68,9 +75,16 @@ export function Header({ variant = "default" }: HeaderProps) {
           <>
             <Link
               href="/"
-              className="text-[13px] font-medium tracking-[0.2em] text-[#F2EFE9] uppercase md:hidden"
+              aria-label="Kadambari home"
+              className="inline-flex items-center md:hidden"
             >
-              KADAMBARI.
+              <img
+                src="/images/kadambari-logo.png"
+                alt="Kadambari"
+                width={689}
+                height={302}
+                className="h-9 w-auto object-contain"
+              />
             </Link>
             <button
               type="button"
@@ -98,9 +112,16 @@ export function Header({ variant = "default" }: HeaderProps) {
         {/* Desktop Brand */}
         <Link
           href="/"
-          className="hidden text-[13px] font-medium tracking-[0.2em] text-[#F2EFE9] uppercase md:inline-block"
+          aria-label="Kadambari home"
+          className="hidden items-center md:inline-flex"
         >
-          KADAMBARI.
+          <img
+            src="/images/kadambari-logo.png"
+            alt="Kadambari"
+            width={689}
+            height={302}
+            className="h-10 w-auto object-contain"
+          />
         </Link>
 
         {/* Desktop Navigation */}

@@ -34,9 +34,20 @@ export function MobileMenu() {
         className="animate-modal-in fixed inset-0 z-50 flex flex-col justify-between gap-6 overflow-y-auto bg-[#0D0C0B] p-6 text-[#F2EFE9]"
       >
         <div className="flex items-center justify-between border-b border-white/10 pb-4">
-          <span className="text-[13px] font-medium tracking-[0.2em] uppercase">
-            KADAMBARI.
-          </span>
+          <Link
+            href="/"
+            onClick={close}
+            aria-label="Kadambari home"
+            className="inline-flex items-center"
+          >
+            <img
+              src="/images/kadambari-logo.png"
+              alt="Kadambari"
+              width={689}
+              height={302}
+              className="h-9 w-auto object-contain"
+            />
+          </Link>
           <button
             type="button"
             onClick={close}
