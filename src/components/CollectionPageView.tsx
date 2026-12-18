@@ -38,13 +38,6 @@ export function CollectionPageView({
     })),
   ];
 
-  const badgeText =
-    activeSlug === "all"
-      ? undefined
-      : meta.isArchive
-        ? `${products.length} ARCHIVED PIECES`
-        : `${products.length} ONE-OF-A-KIND PIECES`;
-
   return (
     <div className="min-h-screen bg-[#070707] text-[#FFFFFF]">
       <Header />
@@ -54,7 +47,6 @@ export function CollectionPageView({
           script={meta.scriptTitle}
           title={meta.capsTitle}
           image={meta.heroImage}
-          badge={badgeText}
           description={meta.description}
           variant={meta.isArchive ? "archive" : "collection"}
         />
