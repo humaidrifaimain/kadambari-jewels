@@ -26,14 +26,11 @@ export default function AboutPage() {
             data-scroll-reveal
             className="grid grid-cols-1 items-center border border-[#C4C5CB]/30 bg-[#0c0c0c] md:grid-cols-12"
           >
-            <div className="space-y-4 p-7 text-left md:col-span-7 md:p-10 lg:p-12">
-              <span className="text-[11px] tracking-[0.16em] text-[#D4C08B] uppercase">
-                01 · Designer
-              </span>
-              <h2 className="font-heading text-2xl font-normal tracking-[0.04em] text-[#FFFFFF] md:text-3xl">
+            <div className="space-y-5 p-7 text-left md:col-span-7 md:p-10 lg:p-12">
+              <h2 className="font-heading text-3xl font-normal tracking-[0.03em] text-[#D4C08B] md:text-4xl">
                 About the designer
               </h2>
-              <p className="text-[15px] leading-[1.8] text-[#C4C5CB]">
+              <p className="text-[17px] leading-[1.85] text-[#FFFFFF]/90 md:text-[18px]">
                 Making Jewellery is a gift that came to me at a difficult time
                 in my life. When I work with these beautiful old pieces of
                 jewellery and natural gemstones, the peace it brings me is
@@ -42,7 +39,7 @@ export default function AboutPage() {
                 any real value. The way I have chosen to share is by making a
                 few chosen charities that support women and young people.
               </p>
-              <p className="text-[15px] leading-[1.8] text-[#C4C5CB]">
+              <p className="text-[17px] leading-[1.85] text-[#FFFFFF]/90 md:text-[18px]">
                 Profits from the sale of Jewellery at my events are donated to
                 the charity that the event supports. Part proceeds from all
                 sales are donated to one of the many charities that Kadambari
@@ -54,7 +51,7 @@ export default function AboutPage() {
                 src="/images/about-designer.jpg"
                 alt="Portrait of the Kadambari Jewels designer"
                 loading="lazy"
-                className="aspect-[4/3] h-full w-full object-cover object-top md:aspect-auto md:min-h-[380px]"
+                className="aspect-[4/3] h-full w-full object-cover object-top md:aspect-auto md:min-h-[400px]"
               />
             </div>
           </article>
@@ -68,17 +65,14 @@ export default function AboutPage() {
                 src="/images/about-kadambari.jpg"
                 alt="Kadambari Jewels curated vintage and antique necklaces on display"
                 loading="lazy"
-                className="aspect-[4/5] h-full w-full object-cover object-top md:aspect-auto md:min-h-[420px]"
+                className="aspect-[4/5] h-full w-full object-cover object-top md:aspect-auto md:min-h-[440px]"
               />
             </div>
-            <div className="order-1 space-y-4 p-7 text-left md:order-2 md:col-span-7 md:p-10 lg:p-12">
-              <span className="text-[11px] tracking-[0.16em] text-[#D4C08B] uppercase">
-                02 · Heritage
-              </span>
-              <h2 className="font-heading text-2xl font-normal tracking-[0.04em] text-[#FFFFFF] md:text-3xl">
+            <div className="order-1 space-y-5 p-7 text-left md:order-2 md:col-span-7 md:p-10 lg:p-12">
+              <h2 className="font-heading text-3xl font-normal tracking-[0.03em] text-[#D4C08B] md:text-4xl">
                 About Kadambari
               </h2>
-              <p className="text-[15px] leading-[1.8] text-[#C4C5CB]">
+              <p className="text-[17px] leading-[1.85] text-[#FFFFFF]/90 md:text-[18px]">
                 For thousands of years, women have used jewellery as an integral
                 part of their dress. Kadambari jewels brings you a pallette of
                 beautiful jewellery inspired by ancient Indian, Central and
@@ -88,7 +82,7 @@ export default function AboutPage() {
                 piece is unique, no two pieces are ever the same and cannot be
                 recreated in the identical style.
               </p>
-              <p className="text-[15px] leading-[1.8] text-[#C4C5CB]">
+              <p className="text-[17px] leading-[1.85] text-[#FFFFFF]/90 md:text-[18px]">
                 The regions of Central Asia, The middle East, North Africa,
                 South and South East Asia have old civilisations rich in history
                 and culture, and a lot of this is reflected in their jewellery,
@@ -104,29 +98,26 @@ export default function AboutPage() {
             className="grid grid-cols-1 items-center border border-[#C4C5CB]/30 bg-[#0c0c0c] md:grid-cols-12"
           >
             <div className="space-y-6 p-7 text-left md:col-span-7 md:p-10 lg:p-12">
-              <span className="text-[11px] tracking-[0.16em] text-[#D4C08B] uppercase">
-                03 · Philanthropy
-              </span>
-              <h2 className="font-heading text-xl font-normal tracking-[0.04em] text-[#D4C08B] md:text-2xl">
+              <h2 className="font-heading text-2xl font-normal tracking-[0.03em] text-[#D4C08B] md:text-3xl">
                 Sales of Kadambari jewellery support charities in Sri Lanka and
                 India
               </h2>
               <div className="grid grid-cols-1 gap-6 sm:grid-cols-2">
                 <div>
-                  <h3 className="text-xs font-medium tracking-[0.16em] text-[#FFFFFF] uppercase">
+                  <h3 className="text-sm font-medium tracking-[0.14em] text-[#FFFFFF] uppercase md:text-base">
                     Sri Lanka
                   </h3>
-                  <ul className="mt-2.5 space-y-2 text-[15px] text-[#C4C5CB]">
+                  <ul className="mt-3 space-y-2.5 text-[17px] text-[#FFFFFF]/90 md:text-[18px]">
                     <li>Sunera Foundation</li>
                     <li>Deaf and Blind Aid Lanka</li>
                     <li>Wheelchairs to go</li>
                   </ul>
                 </div>
                 <div>
-                  <h3 className="text-xs font-medium tracking-[0.16em] text-[#FFFFFF] uppercase">
+                  <h3 className="text-sm font-medium tracking-[0.14em] text-[#FFFFFF] uppercase md:text-base">
                     India
                   </h3>
-                  <ul className="mt-2.5 space-y-2 text-[15px] text-[#C4C5CB]">
+                  <ul className="mt-3 space-y-2.5 text-[17px] text-[#FFFFFF]/90 md:text-[18px]">
                     <li>I-india</li>
                     <li>Protsahan</li>
                   </ul>
@@ -138,7 +129,7 @@ export default function AboutPage() {
                 src="/images/about-charities.jpg"
                 alt="Guests admiring Kadambari Jewels pieces at a charity trunk show"
                 loading="lazy"
-                className="aspect-[4/5] h-full w-full object-cover object-top md:aspect-auto md:min-h-[380px]"
+                className="aspect-[4/5] h-full w-full object-cover object-top md:aspect-auto md:min-h-[400px]"
               />
             </div>
           </article>
