@@ -14,20 +14,13 @@ export default function HomePage() {
       <main>
         <HomeHero />
 
-        {/* 2. Atmospheric Temple & Gold Banner */}
-        <section className="relative h-[220px] w-full overflow-hidden border-y border-[#C4C5CB]/15 sm:h-[260px] md:h-[310px]">
+        {/* 2. Client Option 1 Home Page Banner */}
+        <section className="relative w-full overflow-hidden border-y border-[#C4C5CB]/15 bg-[#070707]">
           <img
-            src="/images/banner-temple-gold.jpg"
-            alt="Classical temple colonnade with antique gold necklaces"
-            className="absolute inset-0 h-full w-full object-cover object-center opacity-75"
+            src="/images/banner-home-option-1.png"
+            alt="A Treasured Past, Reborn — Kadambari antique heirloom necklaces"
+            className="mx-auto block h-auto max-h-[420px] w-full object-cover object-center"
           />
-          <div className="absolute inset-0 bg-[#070707]/45" />
-          <div className="relative z-10 mx-auto flex h-full max-w-[1200px] items-center justify-end px-6 text-left md:px-12">
-            <p className="max-w-[200px] text-[11px] md:max-w-[430px] font-light leading-[1.65] tracking-[0.12em] text-[#FFFFFF] uppercase sm:text-[14px] md:text-[16px]">
-              PRESERVING THE <span className="text-[#D4C08B]">ETERNAL BEAUTY</span> OF ANTIQUITY THROUGH{" "}
-              <span className="text-[#D4C08B]">ONE-OF-A-KIND</span> HEIRLOOM JEWELRY AND ADORNMENT.
-            </p>
-          </div>
         </section>
 
         {/* 3. Brand Statement with Marble Eyes Inset */}
@@ -63,10 +56,11 @@ export default function HomePage() {
         {/* 6. New Pieces in the Gallery Carousel */}
         <HomeNewPiecesCarousel />
 
-        {/* 7. Curved Marble Hands Banner */}
+        {/* 7. Bottom Home Page Banner */}
         <CurvedBanner
-          imageSrc="/images/banner-marble-hands.jpg"
-          imageAlt="Classical marble hands adorned with antique gold cuffs and gemstone rings"
+          imageSrc="/images/banner-home-bottom.png"
+          imageAlt="Kadambari — Antique and vintage jewels, embracing the past and rooted in the present"
+          heightClassName="h-[260px] sm:h-[340px] md:h-[420px]"
         />
       </main>
 

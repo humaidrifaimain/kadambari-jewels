@@ -24,15 +24,15 @@ export function Header({ variant = "default" }: HeaderProps) {
   const isContactActive = pathname === "/contact";
 
   const navLinkClass = (active: boolean) =>
-    `border-b pb-1 text-[11px] tracking-[0.04em] transition-colors ${
+    `border-b pb-1 text-[14px] md:text-[15px] tracking-[0.06em] transition-colors ${
       active
         ? "border-[#D4C08B] text-[#D4C08B]"
-        : "border-transparent text-[#FFFFFF]/85 hover:text-[#D4C08B]"
+        : "border-transparent text-[#FFFFFF]/90 hover:text-[#D4C08B]"
     }`;
 
   return (
     <header className="sticky top-0 z-40 w-full border-b border-[#C4C5CB]/30 bg-[#070707]">
-      <div className="mx-auto flex h-14 max-w-[1440px] items-center justify-between px-5 md:px-10">
+      <div className="mx-auto flex h-20 max-w-[1440px] items-center justify-between px-5 md:h-24 md:px-10">
         {/* Mobile Layout */}
         {isDetail ? (
           <>
@@ -66,7 +66,7 @@ export function Header({ variant = "default" }: HeaderProps) {
                 alt="Kadambari"
                 width={689}
                 height={302}
-                className="h-9 w-auto object-contain"
+                className="h-14 w-auto object-contain"
               />
             </Link>
             <div className="w-8 md:hidden" aria-hidden="true" />
@@ -83,7 +83,7 @@ export function Header({ variant = "default" }: HeaderProps) {
                 alt="Kadambari"
                 width={689}
                 height={302}
-                className="h-9 w-auto object-contain"
+                className="h-14 w-auto object-contain"
               />
             </Link>
             <button
@@ -120,14 +120,14 @@ export function Header({ variant = "default" }: HeaderProps) {
             alt="Kadambari"
             width={689}
             height={302}
-            className="h-10 w-auto object-contain"
+            className="h-14 w-auto object-contain md:h-16"
           />
         </Link>
 
         {/* Desktop Navigation */}
         <nav
           aria-label="Primary navigation"
-          className="hidden items-center gap-7 md:flex"
+          className="hidden items-center gap-8 md:flex lg:gap-10"
         >
           <Link
             href="/collections"
@@ -164,11 +164,11 @@ export function Header({ variant = "default" }: HeaderProps) {
                 type="button"
                 onClick={() => setIsSearchOpen(true)}
                 aria-label="Search pieces"
-                className="text-[#FFFFFF]/85 transition-colors hover:text-[#FFFFFF] active:scale-95"
+                className="text-[#FFFFFF]/90 transition-colors hover:text-[#D4C08B] active:scale-95"
               >
                 <svg
-                  width="14"
-                  height="14"
+                  width="18"
+                  height="18"
                   viewBox="0 0 24 24"
                   fill="none"
                   stroke="currentColor"
@@ -183,11 +183,11 @@ export function Header({ variant = "default" }: HeaderProps) {
                 type="button"
                 onClick={() => setIsCartOpen(true)}
                 aria-label="Open cart"
-                className="relative text-[#FFFFFF]/85 transition-colors hover:text-[#FFFFFF] active:scale-95"
+                className="relative text-[#FFFFFF]/90 transition-colors hover:text-[#D4C08B] active:scale-95"
               >
                 <svg
-                  width="15"
-                  height="15"
+                  width="19"
+                  height="19"
                   viewBox="0 0 24 24"
                   fill="none"
                   stroke="currentColor"
@@ -199,7 +199,7 @@ export function Header({ variant = "default" }: HeaderProps) {
                   <path d="M2 3H5L7.6 15.2H19.4L21.5 7H6.2" />
                 </svg>
                 {cart.length > 0 && (
-                  <span className="absolute -top-1.5 -right-2 flex h-3.5 w-3.5 items-center justify-center rounded-full bg-[#D4C08B] text-[8px] font-medium text-[#070707]">
+                  <span className="absolute -top-1.5 -right-2 flex h-4 w-4 items-center justify-center rounded-full bg-[#D4C08B] text-[10px] font-medium text-[#070707]">
                     {cart.length}
                   </span>
                 )}

@@ -150,7 +150,7 @@ export function CollectionPageView({
 
         {/* Curved Closing Banner */}
         <CurvedBanner
-          imageSrc={meta.isArchive ? "/images/banner-colonnade.jpg" : "/images/banner-collection-closing.jpg"}
+          imageSrc={meta.isArchive ? "/images/banner-archive-page.png" : "/images/banner-collection-closing.jpg"}
           imageAlt="Preservation of imperishable beauty"
           heightClassName="h-[250px] sm:h-[300px] md:h-[350px]"
         >

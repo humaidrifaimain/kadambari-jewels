@@ -31,13 +31,13 @@ export function ScrollReveals() {
           } else if (!el.matches(":focus-within")) {
             el.setAttribute(
               "data-reveal-dir",
-              entry.boundingClientRect.top < 56 ? "above" : "below"
+              entry.boundingClientRect.top < 96 ? "above" : "below"
             );
             el.setAttribute("data-reveal-state", "hidden");
           }
         }
       },
-      { rootMargin: "-52px 0px -36px 0px", threshold: 0.08 }
+      { rootMargin: "-96px 0px -36px 0px", threshold: 0.08 }
     );
 
     function register() {
@@ -52,14 +52,14 @@ export function ScrollReveals() {
 
         const rect = element.getBoundingClientRect();
         const inView =
-          rect.top < window.innerHeight * 0.94 && rect.bottom > 56;
+          rect.top < window.innerHeight * 0.94 && rect.bottom > 96;
 
         if (inView) {
           element.setAttribute("data-reveal-state", "visible");
         } else {
           element.setAttribute(
             "data-reveal-dir",
-            rect.top < 56 ? "above" : "below"
+            rect.top < 96 ? "above" : "below"
           );
           element.setAttribute("data-reveal-state", "hidden");
         }

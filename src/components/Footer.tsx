@@ -79,20 +79,28 @@ export function Footer() {
           <div className="mt-3 space-y-1 text-[10px] tracking-[0.04em] text-[#C4C5CB]">
             <p>
               <a
-                href="mailto:inquiries@kadambari.com"
+                href="mailto:rashantha.devanesan@gmail.com"
                 className="transition-colors hover:text-[#FFFFFF]"
               >
-                inquiries@kadambari.com
+                rashantha.devanesan@gmail.com
               </a>
             </p>
-            <p>
+            <p className="flex flex-wrap gap-3 md:justify-end">
               <a
-                href="https://wa.me/8004098697"
+                href="https://www.instagram.com/kadambarijewels/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="transition-colors hover:text-[#FFFFFF]"
+                className="transition-colors hover:text-[#D4C08B]"
               >
-                +800 409 8697 or WhatsApp
+                Instagram
+              </a>
+              <a
+                href="https://www.facebook.com/kadambari.jewels/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="transition-colors hover:text-[#D4C08B]"
+              >
+                Facebook
               </a>
             </p>
           </div>

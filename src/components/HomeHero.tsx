@@ -1,17 +1,17 @@
 import Link from "next/link";
 
-const bustImage = "/images/hero-bust.jpg";
+const heroCutout = "/images/hero-three-people.png";
 
 export function HomeHero() {
   return (
     <section className="home-hero" aria-labelledby="home-hero-title">
       <div className="home-hero__portrait">
         <img
-          src={bustImage}
-          width={864}
-          height={1152}
+          src={heroCutout}
+          width={784}
+          height={1104}
           fetchPriority="high"
-          alt="Classical marble bust wearing an antique gold medallion"
+          alt="Three models wearing Kadambari antique silver and heirloom jewelry"
         />
       </div>
 
