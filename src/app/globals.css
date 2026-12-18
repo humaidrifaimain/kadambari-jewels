@@ -224,8 +224,8 @@ html:has(dialog[open]) { overflow: hidden; }
   content: "";
   position: absolute;
   inset-block: 0;
-  width: min(14vw, 180px);
-  z-index: 2;
+  width: min(10vw, 120px);
+  z-index: 1;
   pointer-events: none;
 }
 .home-hero::before {
@@ -239,7 +239,7 @@ html:has(dialog[open]) { overflow: hidden; }
 
 .home-hero__portrait {
   position: absolute;
-  z-index: 2;
+  z-index: 3;
   left: 50%;
   bottom: 0;
   height: 93%;
@@ -261,10 +261,10 @@ html:has(dialog[open]) { overflow: hidden; }
 .home-hero__title {
   position: absolute;
   inset: 0;
-  z-index: 1;
+  z-index: 2;
   pointer-events: none;
 }
-.home-hero__caption { z-index: 3; }
+.home-hero__caption { z-index: 4; }
 
 .home-hero__title > span {
   position: absolute;
@@ -289,28 +289,28 @@ html:has(dialog[open]) { overflow: hidden; }
 .home-hero__timeless {
   top: 13%;
   left: 3.5%;
-  font-size: clamp(64px, 8.6vw, 126px);
+  font-size: clamp(64px, 8.4vw, 122px);
 }
 
 .home-hero__antiquity {
   top: 19%;
   right: 3.5%;
-  font-size: clamp(38px, 5.4vw, 78px);
+  font-size: clamp(34px, 5vw, 72px);
 }
 
 .home-hero__modern {
   top: 39%;
   left: 50%;
   transform: translateX(-50%);
-  font-size: clamp(38px, 6.2vw, 90px);
-  letter-spacing: 0.04em;
+  font-size: clamp(30px, 5.1vw, 74px);
+  letter-spacing: 0.02em;
 }
 
 .home-hero__era {
   top: 52%;
   right: 11%;
   left: auto;
-  font-size: clamp(62px, 8.2vw, 120px);
+  font-size: clamp(60px, 8vw, 116px);
 }
 
 .home-hero__caption {
@@ -496,27 +496,30 @@ html:has(dialog[open]) { overflow: hidden; }
   .home-hero__timeless {
     top: 3.5%;
     left: 6%;
-    font-size: clamp(50px, 14.5vw, 84px);
+    font-size: clamp(48px, 13.5vw, 80px);
   }
 
   .home-hero__antiquity {
-    top: 11%;
+    top: 11.5%;
     right: 6%;
-    font-size: clamp(26px, 8vw, 48px);
+    font-size: clamp(22px, 6.8vw, 40px);
   }
 
   .home-hero__modern {
-    top: 18%;
-    left: 50%;
-    transform: translateX(-50%);
-    font-size: clamp(26px, 8vw, 48px);
+    top: 18.5%;
+    left: 0;
+    right: 0;
+    transform: none;
+    text-align: center;
+    font-size: clamp(20px, 5.5vw, 34px);
+    letter-spacing: 0.02em;
   }
 
   .home-hero__era {
     top: 23.5%;
     right: 8%;
     left: auto;
-    font-size: clamp(40px, 12vw, 72px);
+    font-size: clamp(38px, 11vw, 68px);
   }
 
   .home-hero__caption { justify-content: center; bottom: 6%; }
