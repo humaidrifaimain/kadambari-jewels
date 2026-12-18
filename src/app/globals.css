@@ -241,8 +241,8 @@ html:has(dialog[open]) { overflow: hidden; }
   position: absolute;
   z-index: 3;
   left: 50%;
-  bottom: 0;
-  height: 93%;
+  bottom: -2%;
+  height: 102%;
   width: auto;
   transform: translateX(-50%);
   pointer-events: none;
@@ -287,30 +287,32 @@ html:has(dialog[open]) { overflow: hidden; }
 }
 
 .home-hero__timeless {
-  top: 13%;
-  left: 3.5%;
-  font-size: clamp(64px, 8.4vw, 122px);
+  top: 15%;
+  left: 2.5%;
+  font-size: clamp(74px, 10.2vw, 152px);
 }
 
 .home-hero__antiquity {
-  top: 19%;
-  right: 3.5%;
-  font-size: clamp(34px, 5vw, 72px);
+  top: 22%;
+  right: 2.5%;
+  font-size: clamp(42px, 6.4vw, 94px);
 }
 
 .home-hero__modern {
-  top: 39%;
-  left: 50%;
-  transform: translateX(-50%);
-  font-size: clamp(30px, 5.1vw, 74px);
+  top: 37%;
+  left: 0;
+  right: 0;
+  transform: none;
+  text-align: center;
+  font-size: clamp(42px, 6.8vw, 98px);
   letter-spacing: 0.02em;
 }
 
 .home-hero__era {
-  top: 52%;
-  right: 11%;
-  left: auto;
-  font-size: clamp(60px, 8vw, 116px);
+  top: 48%;
+  left: 66%;
+  right: auto;
+  font-size: clamp(68px, 9.2vw, 136px);
 }
 
 .home-hero__caption {
@@ -482,7 +484,7 @@ html:has(dialog[open]) { overflow: hidden; }
     min-height: var(--home-hero-height);
   }
   .home-hero__portrait {
-    height: 67%;
+    height: 75%;
     width: auto;
     bottom: 0;
     left: 50%;
@@ -494,32 +496,32 @@ html:has(dialog[open]) { overflow: hidden; }
   }
 
   .home-hero__timeless {
-    top: 3.5%;
-    left: 6%;
-    font-size: clamp(48px, 13.5vw, 80px);
+    top: 3%;
+    left: 5%;
+    font-size: clamp(48px, 13.5vw, 78px);
   }
 
   .home-hero__antiquity {
-    top: 11.5%;
-    right: 6%;
-    font-size: clamp(22px, 6.8vw, 40px);
+    top: 11%;
+    right: 5%;
+    font-size: clamp(24px, 7.2vw, 42px);
   }
 
   .home-hero__modern {
-    top: 18.5%;
+    top: 17.5%;
     left: 0;
     right: 0;
     transform: none;
     text-align: center;
-    font-size: clamp(20px, 5.5vw, 34px);
+    font-size: clamp(23px, 6.4vw, 38px);
     letter-spacing: 0.02em;
   }
 
   .home-hero__era {
-    top: 23.5%;
-    right: 8%;
+    top: 22.5%;
+    right: 7%;
     left: auto;
-    font-size: clamp(38px, 11vw, 68px);
+    font-size: clamp(38px, 11vw, 66px);
   }
 
   .home-hero__caption { justify-content: center; bottom: 6%; }
@@ -536,8 +538,8 @@ html:has(dialog[open]) { overflow: hidden; }
 }
 
 @keyframes kadambari-hero-type-in {
-  from { opacity: 0.8; transform: translateY(7px); }
-  to { opacity: 1; transform: translateY(0); }
+  from { opacity: 0.8; translate: 0 7px; }
+  to { opacity: 1; translate: 0 0; }
 }
 
 @keyframes kadambari-hero-art-in {
