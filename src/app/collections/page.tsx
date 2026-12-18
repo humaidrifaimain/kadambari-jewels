@@ -13,7 +13,7 @@ export default function AllCollectionsPage() {
         capsTitle: "COLLECTIONS",
         description:
           "Heirloom adornments curated across Central Asia, South Asia, East Asia, and the Connoisseur's Collection.",
-        heroImage: "/images/connoisseur-pedestal-hero.jpg",
+        heroImage: "/images/collection-hero-trio.jpg",
       }}
       products={products}
     />

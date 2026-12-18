@@ -26,7 +26,7 @@ export const COLLECTIONS: CollectionMeta[] = [
     tabLabel: "CENTRAL ASIA",
     description:
       "Silk Road heirloom adornments wrought in hammered 22K gold, carnelian, and ancient turquoise.",
-    heroImage: "/images/kj-products/7.jpg",
+    heroImage: "/images/collection-hero-trio.jpg",
     portraitImage: "/images/kj-products/7.jpg",
   },
   {
@@ -37,7 +37,7 @@ export const COLLECTIONS: CollectionMeta[] = [
     tabLabel: "SOUTH ASIA",
     description:
       "Royal courtly treasures featuring uncut emeralds, Basra pearls, and intricate Kundan and filigree work.",
-    heroImage: "/images/kj-products/6.jpg",
+    heroImage: "/images/collection-hero-trio.jpg",
     portraitImage: "/images/kj-products/6.jpg",
   },
   {
@@ -48,7 +48,7 @@ export const COLLECTIONS: CollectionMeta[] = [
     tabLabel: "EAST ASIA",
     description:
       "Imperial jade, carved filigree gold, and heirloom ornaments preserved from dynastic ateliers.",
-    heroImage: "/images/kj-products/12.jpg",
+    heroImage: "/images/collection-hero-trio.jpg",
     portraitImage: "/images/kj-products/12.jpg",
   },
   {
@@ -59,7 +59,7 @@ export const COLLECTIONS: CollectionMeta[] = [
     tabLabel: "CONNOISSEUR'S",
     description:
       "Gold filigree, carved cameos, and rare stones, selected for the most discerning eye.",
-    heroImage: "/images/kj-products/17.jpg",
+    heroImage: "/images/collection-hero-trio.jpg",
     portraitImage: "/images/kj-products/17.jpg",
   },
   {
