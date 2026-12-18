@@ -854,14 +854,14 @@ html:has(dialog[open]) { overflow: hidden; }
 
 .collection-hero[data-piece-hero="true"] .collection-hero__photo {
   width: auto;
-  max-width: min(92vw, 680px);
-  height: 82%;
+  max-width: min(88vw, 560px);
+  height: 64%;
   align-self: end;
   object-fit: contain;
   object-position: center bottom;
-  margin-bottom: clamp(44px, 6vh, 72px);
-  mask-image: radial-gradient(ellipse 72% 76% at 50% 48%, #000 52%, transparent 94%),
-    linear-gradient(180deg, transparent 0%, #000 12%, #000 82%, transparent 100%);
+  margin-bottom: clamp(82px, 12vh, 116px);
+  mask-image: radial-gradient(ellipse 72% 76% at 50% 48%, #000 54%, transparent 94%),
+    linear-gradient(180deg, transparent 0%, #000 10%, #000 88%, transparent 100%);
   mask-composite: intersect;
 }
 
