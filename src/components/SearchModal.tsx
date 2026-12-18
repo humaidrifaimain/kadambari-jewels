@@ -32,10 +32,10 @@ export function SearchModal() {
         onClick={() => setIsSearchOpen(false)}
       >
         <div
-          className="animate-modal-in w-full max-w-2xl border border-white/15 bg-[#0D0C0B] p-6 text-[#F2EFE9]"
+          className="animate-modal-in w-full max-w-2xl border border-[#C4C5CB]/25 bg-[#070707] p-6 text-[#FFFFFF]"
           onClick={(e) => e.stopPropagation()}
         >
-          <div className="flex items-center justify-between border-b border-white/15 pb-3">
+          <div className="flex items-center justify-between border-b border-[#C4C5CB]/25 pb-3">
             <input
               type="text"
               data-initial-focus
@@ -43,25 +43,25 @@ export function SearchModal() {
               value={query}
               onChange={(e) => setQuery(e.target.value)}
               placeholder="Search pieces, gemstones, or origins..."
-              className="w-full bg-transparent text-sm text-[#F2EFE9] placeholder-[#A8A29A] focus:outline-none"
+              className="w-full bg-transparent text-sm text-[#FFFFFF] placeholder-[#C4C5CB] focus:outline-none"
             />
             <button
               type="button"
               onClick={() => setIsSearchOpen(false)}
-              className="ml-4 text-[10px] tracking-[0.16em] text-[#A8A29A] uppercase transition-colors hover:text-[#F2EFE9]"
+              className="ml-4 text-[10px] tracking-[0.16em] text-[#C4C5CB] uppercase transition-colors hover:text-[#FFFFFF]"
             >
               Close
             </button>
           </div>
 
           <div className="mt-5 grid max-h-[60vh] grid-cols-1 gap-4 overflow-y-auto sm:grid-cols-2">
-            {results.length === 0 && <p role="status" className="text-sm text-[#A8A29A]">No pieces found. Try a different name or gemstone.</p>}
+            {results.length === 0 && <p role="status" className="text-sm text-[#C4C5CB]">No pieces found. Try a different name or gemstone.</p>}
             {results.map((product) => (
               <Link
                 key={product.slug}
                 href={`/products/${product.slug}`}
                 onClick={() => setIsSearchOpen(false)}
-                className="flex items-center gap-3 border border-white/10 bg-[#141312] p-2.5 transition-colors hover:border-white/30"
+                className="flex items-center gap-3 border border-[#C4C5CB]/20 bg-[#111111] p-2.5 transition-colors hover:border-white/30"
               >
                 <img
                   src={product.image}
@@ -74,10 +74,10 @@ export function SearchModal() {
                       ? `${product.scriptTitle} ${product.title}`
                       : product.title}
                   </p>
-                  <p className="truncate text-[10px] text-[#A8A29A]">
+                  <p className="truncate text-[10px] text-[#C4C5CB]">
                     {product.subtitle}
                   </p>
-                  <p className="mt-0.5 text-[10px] text-[#F2EFE9]">
+                  <p className="mt-0.5 text-[10px] text-[#FFFFFF]">
                     {product.sold ? "SOLD" : formatPrice(product.priceUsd, true)}
                   </p>
                 </div>

@@ -34,7 +34,7 @@ export default async function ProductDetailPage({
   const relatedPieces = getRelatedProducts(product.slug, 4);
 
   return (
-    <div className="min-h-screen bg-[#0D0C0B] text-[#F2EFE9]">
+    <div className="min-h-screen bg-[#070707] text-[#FFFFFF]">
       <Header variant="detail" />
 
       <main>
@@ -51,10 +51,10 @@ export default async function ProductDetailPage({
           heightClassName="h-[220px] sm:h-[280px] md:h-[330px]"
         >
           <div className="text-center">
-            <p className="font-script text-[36px] leading-none text-[#C96B52] sm:text-[44px] md:text-[54px]">
+            <p className="font-script text-[36px] leading-none text-[#D4C08B] sm:text-[44px] md:text-[54px]">
               Crafted by hand,
             </p>
-            <p className="mt-1 text-[17px] font-light tracking-[0.02em] text-[#F2EFE9] sm:text-[22px] md:text-[28px]">
+            <p className="mt-1 text-[17px] font-light tracking-[0.02em] text-[#FFFFFF] sm:text-[22px] md:text-[28px]">
               preserved through{" "}
               <span className="font-serif-italic text-[20px] sm:text-[26px] md:text-[32px]">
                 centuries

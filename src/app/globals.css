@@ -1,14 +1,14 @@
 @import "tailwindcss";
 
 :root {
-  --bg-primary: #0D0C0B;
-  --bg-surface: #141312;
-  --border-hairline: rgba(255, 255, 255, 0.14);
-  --text-primary: #F2EFE9;
-  --text-muted: #A8A29A;
-  --accent-script: #C96B52;
-  --btn-solid-bg: #F0ECE4;
-  --btn-solid-text: #0D0C0B;
+  --bg-primary: #070707;
+  --bg-surface: #111111;
+  --border-hairline: rgba(196, 197, 203, 0.22);
+  --text-primary: #FFFFFF;
+  --text-muted: #C4C5CB;
+  --accent-script: #D4C08B;
+  --btn-solid-bg: #D4C08B;
+  --btn-solid-text: #070707;
   --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
   --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
 }
@@ -16,24 +16,32 @@
 @theme inline {
   --color-background: var(--bg-primary);
   --color-foreground: var(--text-primary);
-  --font-sans: var(--font-inter), "Inter", sans-serif;
+  --font-sans: var(--font-alegreya-sans), "Alegreya Sans", sans-serif;
+  --font-heading: var(--font-buenard), "Buenard", Georgia, serif;
   --font-script: var(--font-pinyon), "Pinyon Script", cursive;
   --font-serif: var(--font-cormorant), "Cormorant Garamond", Georgia, serif;
 }
 
 html {
-  background-color: #0D0C0B;
-  color: #F2EFE9;
+  background-color: #070707;
+  color: #FFFFFF;
   scroll-behavior: smooth;
 }
 
 body {
-  background-color: #0D0C0B;
-  color: #F2EFE9;
-  font-family: var(--font-inter), "Inter", sans-serif;
+  background-color: #070707;
+  color: #FFFFFF;
+  font-family: var(--font-alegreya-sans), "Alegreya Sans", sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+.font-heading {
+  font-family: var(--font-buenard), "Buenard", Georgia, serif;
 }
 
 .font-script {
@@ -46,12 +54,12 @@ body {
 }
 
 ::selection {
-  background-color: rgba(201, 107, 82, 0.35);
-  color: #F2EFE9;
+  background-color: rgba(212, 192, 139, 0.35);
+  color: #FFFFFF;
 }
 
 :focus-visible {
-  outline: 1px solid #C96B52;
+  outline: 1px solid #D4C08B;
   outline-offset: 3px;
 }
 
@@ -189,18 +197,20 @@ html:has(dialog[open]) { overflow: hidden; }
   .gallery-filter:hover:not([aria-current]) { text-decoration: underline; text-underline-offset: 0.4em; }
 }
 
-/* Hero proportions are independent of image loading and motion. */
+/* Hero covers full viewport on any resolution while preserving portrait silhouette proportions. */
 .home-hero {
   position: relative;
   isolation: isolate;
   overflow: hidden;
-  max-width: 1440px;
-  --home-hero-height: clamp(575px, 55vw, 800px);
-  --home-portrait-width: 49%;
+  width: 100%;
+  max-width: none;
+  --home-hero-height: max(560px, calc(100svh - 56px));
+  --home-portrait-width: min(49vw, calc(var(--home-hero-height) * 0.74));
   --home-portrait-top: calc(var(--home-hero-height) * -0.03);
+  height: var(--home-hero-height);
   min-height: var(--home-hero-height);
   margin-inline: auto;
-  background: radial-gradient(ellipse at 53% 43%, #191611 0%, var(--bg-primary) 68%);
+  background: radial-gradient(ellipse at 53% 43%, #161410 0%, var(--bg-primary) 68%);
 }
 
 .home-hero__portrait {
@@ -254,10 +264,11 @@ html:has(dialog[open]) { overflow: hidden; }
 
 .home-hero__antiquity, .home-hero__modern {
   color: var(--text-primary);
+  font-family: var(--font-buenard), "Buenard", Georgia, serif;
   font-weight: 400;
-  letter-spacing: -0.045em;
+  letter-spacing: -0.035em;
   text-transform: uppercase;
-  text-shadow: 0 2px 18px #0d0c0b;
+  text-shadow: 0 2px 18px #070707;
 }
 
 .home-hero__timeless {
@@ -307,9 +318,10 @@ html:has(dialog[open]) { overflow: hidden; }
   justify-content: center;
   min-height: 38px;
   padding: 0.4rem 1rem;
-  border: 1px solid rgb(242 239 233 / 42%);
+  border: 1px solid rgba(212, 192, 139, 0.55);
   border-radius: 999px;
-  background: rgb(13 12 11 / 70%);
+  background: rgba(7, 7, 7, 0.72);
+  color: #D4C08B;
   font-size: clamp(9px, 0.9vw, 13px);
   letter-spacing: 0.09em;
   text-transform: uppercase;
@@ -348,9 +360,10 @@ html:has(dialog[open]) { overflow: hidden; }
 
 .collection-hero__title > :last-child {
   color: var(--text-primary);
+  font-family: var(--font-buenard), "Buenard", Georgia, serif;
   font-size: clamp(29px, 7.6vw, 110px);
   font-weight: 400;
-  letter-spacing: -0.047em;
+  letter-spacing: -0.04em;
 }
 
 .collection-hero__image {
@@ -378,9 +391,10 @@ html:has(dialog[open]) { overflow: hidden; }
 
 .collection-hero__caption > span {
   display: inline-block;
-  border: 1px solid rgb(242 239 233 / 38%);
+  border: 1px solid rgba(196, 197, 203, 0.4);
   border-radius: 999px;
-  background: rgb(13 12 11 / 70%);
+  background: rgba(7, 7, 7, 0.75);
+  color: #D4C08B;
   padding: 3px 13px;
   font-size: clamp(8px, 0.85vw, 12px);
   letter-spacing: 0.12em;
@@ -392,7 +406,7 @@ html:has(dialog[open]) { overflow: hidden; }
   font-size: clamp(10px, 1.08vw, 15px);
   line-height: 1.4;
   text-wrap: balance;
-  text-shadow: 0 2px 10px #0d0c0b, 0 2px 10px #0d0c0b;
+  text-shadow: 0 2px 10px #070707, 0 2px 10px #070707;
 }
 
 .product-hero-media {
@@ -436,14 +450,18 @@ html:has(dialog[open]) { overflow: hidden; }
 @media (hover: hover) and (pointer: fine) {
   .hero-link:hover {
     color: var(--bg-primary);
-    background: var(--text-primary);
-    border-color: var(--text-primary);
+    background: var(--accent-script);
+    border-color: var(--accent-script);
   }
   .product-hero-thumb:hover { opacity: 1; }
 }
 
 @media (width < 768px) {
-  .home-hero { min-height: clamp(610px, 187vw, 900px); }
+  .home-hero {
+    --home-hero-height: max(600px, calc(100svh - 56px));
+    height: var(--home-hero-height);
+    min-height: var(--home-hero-height);
+  }
   .home-hero__portrait {
     width: min(115%, 550px);
     top: 25.5%;
@@ -589,10 +607,11 @@ html:has(dialog[open]) { overflow: hidden; }
 .home-showcase__heading h2,
 .home-showcase__heading > :last-child {
   color: var(--text-primary);
+  font-family: var(--font-buenard), "Buenard", Georgia, serif;
   font-size: clamp(16px, 3.45vw, 49px);
   line-height: 0.95;
-  font-weight: 300;
-  letter-spacing: -0.045em;
+  font-weight: 400;
+  letter-spacing: -0.04em;
 }
 .home-showcase__heading h2 { white-space: nowrap; }
 .home-showcase__heading h2 > :first-child {
@@ -823,7 +842,7 @@ html:has(dialog[open]) { overflow: hidden; }
 }
 .collection-hero--framed .collection-hero__caption p {
   max-width: min(53ch, 100%);
-  color: #d4c9bd;
+  color: #C4C5CB;
   padding-inline: 7px;
 }
 

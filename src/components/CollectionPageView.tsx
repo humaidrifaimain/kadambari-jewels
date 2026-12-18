@@ -47,7 +47,7 @@ export function CollectionPageView({
         : `${products.length} ONE-OF-A-KIND PIECES`;
 
   return (
-    <div className="min-h-screen bg-[#0D0C0B] text-[#F2EFE9]">
+    <div className="min-h-screen bg-[#070707] text-[#FFFFFF]">
       <Header />
 
       <main>
@@ -64,7 +64,7 @@ export function CollectionPageView({
         <section className="mx-auto max-w-[1160px] px-5 pt-4 pb-10 md:px-10 md:pb-12">
           <nav
             aria-label="Collection filters"
-            className="flex flex-wrap items-center justify-center gap-x-5 gap-y-3 border-b border-white/[0.08] pb-4 md:gap-x-8"
+            className="flex flex-wrap items-center justify-center gap-x-5 gap-y-3 border-b border-[#C4C5CB]/20 pb-4 md:gap-x-8"
           >
             {tabs.map((tab) => {
               const isActive = tab.slug === activeSlug;
@@ -75,8 +75,8 @@ export function CollectionPageView({
                   href={tab.href}
                   className={`gallery-filter pb-1.5 text-[9px] tracking-[0.14em] uppercase transition-colors duration-200 md:text-[10px] ${
                     isActive
-                      ? "border-b border-[#F2EFE9] text-[#F2EFE9]"
-                      : "text-[#A8A29A] hover:text-[#F2EFE9]"
+                      ? "border-b border-[#FFFFFF] text-[#FFFFFF]"
+                      : "text-[#C4C5CB] hover:text-[#FFFFFF]"
                   }`}
                 >
                   {tab.label}
@@ -97,7 +97,7 @@ export function CollectionPageView({
               >
                 <Link
                   href={`/products/${product.slug}`}
-                  className="group block w-full max-w-[210px] overflow-hidden md:max-w-none bg-[#141312]"
+                  className="group block w-full max-w-[210px] overflow-hidden md:max-w-none bg-[#111111]"
                 >
                   <PieceImageTransition slug={product.slug}>
                     <img
@@ -109,26 +109,26 @@ export function CollectionPageView({
                   </PieceImageTransition>
                 </Link>
 
-                <h2 className="mt-4 text-[11px] font-normal tracking-[0.14em] text-[#F2EFE9] uppercase">
+                <h2 className="mt-4 text-[11px] font-normal tracking-[0.14em] text-[#FFFFFF] uppercase">
                   <Link
                     href={`/products/${product.slug}`}
-                    className="transition-colors duration-200 hover:text-[#C96B52]"
+                    className="transition-colors duration-200 hover:text-[#D4C08B]"
                   >
                     {product.title}
                   </Link>
                 </h2>
 
-                <p className="mt-1 text-[10px] text-[#A8A29A]">
+                <p className="mt-1 text-[10px] text-[#C4C5CB]">
                   {product.subtitle}
                 </p>
 
-                <p className="mt-1.5 text-[10px] tracking-[0.06em] text-[#F2EFE9]/90">
+                <p className="mt-1.5 text-[10px] tracking-[0.06em] text-[#D4C08B]">
                   {product.sold ? "SOLD" : formatPrice(product.priceUsd)}
                 </p>
 
                 <Link
                   href={`/products/${product.slug}`}
-                  className="mt-3 inline-block rounded-full border border-[#F2EFE9]/35 px-4 py-1 text-[8px] tracking-[0.16em] text-[#F2EFE9]/90 uppercase transition-[border-color,background-color,color,transform] duration-200 ease-[cubic-bezier(0.23,1,0.32,1)] hover:border-[#F2EFE9] hover:bg-[#F2EFE9] hover:text-[#0D0C0B] active:scale-[0.98]"
+                  className="mt-3 inline-block rounded-full border border-[#FFFFFF]/35 px-4 py-1 text-[8px] tracking-[0.16em] text-[#FFFFFF]/90 uppercase transition-[border-color,background-color,color,transform] duration-200 ease-[cubic-bezier(0.23,1,0.32,1)] hover:border-[#FFFFFF] hover:bg-[#FFFFFF] hover:text-[#070707] active:scale-[0.98]"
                 >
                   VIEW PIECE
                 </Link>
@@ -144,10 +144,10 @@ export function CollectionPageView({
           heightClassName="h-[250px] sm:h-[300px] md:h-[350px]"
         >
           <div className="max-w-[540px] space-y-1 text-center">
-            <p className="text-[12px] font-light tracking-[0.12em] text-[#F2EFE9] uppercase sm:text-[15px] md:text-[17px]">
+            <p className="text-[12px] font-light tracking-[0.12em] text-[#FFFFFF] uppercase sm:text-[15px] md:text-[17px]">
               THE PRESERVATION OF IMPERISHABLE BEAUTY
             </p>
-            <p className="text-[11px] font-light tracking-[0.14em] text-[#F2EFE9]/85 uppercase sm:text-[13px] md:text-[15px]">
+            <p className="text-[11px] font-light tracking-[0.14em] text-[#FFFFFF]/85 uppercase sm:text-[13px] md:text-[15px]">
               AN ARCHIVE OF ANTIQUE TREASURES
             </p>
           </div>

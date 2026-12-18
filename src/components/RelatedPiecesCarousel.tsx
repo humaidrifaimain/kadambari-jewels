@@ -30,10 +30,10 @@ export function RelatedPiecesCarousel({
   return (
     <section className="mx-auto max-w-[1440px] px-5 py-14 text-center md:px-10 md:py-20">
       <h2 className="flex items-baseline justify-center gap-2">
-        <span className="font-script text-[38px] leading-none text-[#C96B52] md:text-[48px]">
+        <span className="font-script text-[38px] leading-none text-[#D4C08B] md:text-[48px]">
           Related
         </span>
-        <span className="text-[20px] font-light tracking-[0.06em] text-[#F2EFE9] uppercase md:text-[26px]">
+        <span className="text-[20px] font-light tracking-[0.06em] text-[#FFFFFF] uppercase md:text-[26px]">
           PIECES
         </span>
       </h2>
@@ -49,7 +49,7 @@ export function RelatedPiecesCarousel({
           <img
             src={farLeft.image}
             alt={farLeft.title}
-            className="aspect-square w-full bg-[#141312] object-cover"
+            className="aspect-square w-full bg-[#111111] object-cover"
           />
         </button>
 
@@ -62,13 +62,13 @@ export function RelatedPiecesCarousel({
           <img
             src={nearLeft.image}
             alt={nearLeft.title}
-            className="aspect-square w-full bg-[#141312] object-cover"
+            className="aspect-square w-full bg-[#111111] object-cover"
           />
         </button>
 
         <Link
           href={`/products/${center.slug}`}
-          className="group block w-[190px] overflow-hidden bg-[#141312] sm:w-[220px] md:w-[260px]"
+          className="group block w-[190px] overflow-hidden bg-[#111111] sm:w-[220px] md:w-[260px]"
         >
           <img
             key={center.slug}
@@ -87,7 +87,7 @@ export function RelatedPiecesCarousel({
           <img
             src={nearRight.image}
             alt={nearRight.title}
-            className="aspect-square w-full bg-[#141312] object-cover"
+            className="aspect-square w-full bg-[#111111] object-cover"
           />
         </button>
 
@@ -100,18 +100,18 @@ export function RelatedPiecesCarousel({
           <img
             src={farRight.image}
             alt={farRight.title}
-            className="aspect-square w-full bg-[#141312] object-cover"
+            className="aspect-square w-full bg-[#111111] object-cover"
           />
         </button>
       </div>
 
       {/* Pagination */}
-      <div className="mt-6 flex items-center justify-center gap-6 text-[10px] tracking-[0.18em] text-[#A8A29A]">
+      <div className="mt-6 flex items-center justify-center gap-6 text-[10px] tracking-[0.18em] text-[#C4C5CB]">
         <button
           type="button" disabled={total < 2}
           onClick={prev}
           aria-label="Previous related piece"
-          className="grid min-h-11 min-w-11 place-items-center transition-[color,transform] duration-150 hover:text-[#F2EFE9] active:scale-95"
+          className="grid min-h-11 min-w-11 place-items-center transition-[color,transform] duration-150 hover:text-[#FFFFFF] active:scale-95"
         >
           ‹
         </button>
@@ -122,7 +122,7 @@ export function RelatedPiecesCarousel({
           type="button" disabled={total < 2}
           onClick={next}
           aria-label="Next related piece"
-          className="grid min-h-11 min-w-11 place-items-center transition-[color,transform] duration-150 hover:text-[#F2EFE9] active:scale-95"
+          className="grid min-h-11 min-w-11 place-items-center transition-[color,transform] duration-150 hover:text-[#FFFFFF] active:scale-95"
         >
           ›
         </button>
@@ -130,7 +130,7 @@ export function RelatedPiecesCarousel({
 
       <Link
         href={`/collections/${collectionSlug}`}
-        className="mt-6 inline-block rounded-full border border-[#F2EFE9]/35 px-6 py-1.5 text-[9px] tracking-[0.16em] text-[#F2EFE9]/90 uppercase transition-[border-color,background-color,color,transform] duration-200 ease-[cubic-bezier(0.23,1,0.32,1)] hover:border-[#F2EFE9] hover:bg-[#F2EFE9] hover:text-[#0D0C0B] active:scale-[0.98]"
+        className="mt-6 inline-block rounded-full border border-[#FFFFFF]/35 px-6 py-1.5 text-[9px] tracking-[0.16em] text-[#FFFFFF]/90 uppercase transition-[border-color,background-color,color,transform] duration-200 ease-[cubic-bezier(0.23,1,0.32,1)] hover:border-[#FFFFFF] hover:bg-[#FFFFFF] hover:text-[#070707] active:scale-[0.98]"
       >
         VIEW COLLECTION
       </Link>

@@ -25,15 +25,15 @@ export function MobileMenu() {
   const close = () => setIsMobileMenuOpen(false);
   const mobileLinkClass = (href: string, base: string) =>
     pathname === href
-      ? `${base} text-[#F2EFE9] underline underline-offset-8 decoration-[#F2EFE9]`
+      ? `${base} text-[#FFFFFF] underline underline-offset-8 decoration-[#FFFFFF]`
       : base;
 
   return (
     <StoreDialog title="Mobile navigation" onDismiss={close}>
       <div
-        className="animate-modal-in fixed inset-0 z-50 flex flex-col justify-between gap-6 overflow-y-auto bg-[#0D0C0B] p-6 text-[#F2EFE9]"
+        className="animate-modal-in fixed inset-0 z-50 flex flex-col justify-between gap-6 overflow-y-auto bg-[#070707] p-6 text-[#FFFFFF]"
       >
-        <div className="flex items-center justify-between border-b border-white/10 pb-4">
+        <div className="flex items-center justify-between border-b border-[#C4C5CB]/20 pb-4">
           <Link
             href="/"
             onClick={close}
@@ -51,7 +51,7 @@ export function MobileMenu() {
           <button
             type="button"
             onClick={close}
-            className="text-[11px] tracking-[0.16em] text-[#A8A29A] uppercase transition-colors hover:text-[#F2EFE9]"
+            className="text-[11px] tracking-[0.16em] text-[#C4C5CB] uppercase transition-colors hover:text-[#FFFFFF]"
           >
             Close
           </button>
@@ -64,7 +64,7 @@ export function MobileMenu() {
             aria-current={pathname === "/collections" ? "page" : undefined}
             className={mobileLinkClass(
               "/collections",
-              "text-lg tracking-[0.18em] uppercase transition-colors hover:text-[#C96B52]"
+              "text-lg tracking-[0.18em] uppercase transition-colors hover:text-[#D4C08B]"
             )}
           >
             All Collections
@@ -75,7 +75,7 @@ export function MobileMenu() {
             aria-current={pathname === "/collections/central-asia" ? "page" : undefined}
             className={mobileLinkClass(
               "/collections/central-asia",
-              "text-sm tracking-[0.16em] text-[#A8A29A] uppercase transition-colors hover:text-[#F2EFE9]"
+              "text-sm tracking-[0.16em] text-[#C4C5CB] uppercase transition-colors hover:text-[#FFFFFF]"
             )}
           >
             Central Asia
@@ -86,7 +86,7 @@ export function MobileMenu() {
             aria-current={pathname === "/collections/south-asia" ? "page" : undefined}
             className={mobileLinkClass(
               "/collections/south-asia",
-              "text-sm tracking-[0.16em] text-[#A8A29A] uppercase transition-colors hover:text-[#F2EFE9]"
+              "text-sm tracking-[0.16em] text-[#C4C5CB] uppercase transition-colors hover:text-[#FFFFFF]"
             )}
           >
             South Asia
@@ -97,7 +97,7 @@ export function MobileMenu() {
             aria-current={pathname === "/collections/east-asia" ? "page" : undefined}
             className={mobileLinkClass(
               "/collections/east-asia",
-              "text-sm tracking-[0.16em] text-[#A8A29A] uppercase transition-colors hover:text-[#F2EFE9]"
+              "text-sm tracking-[0.16em] text-[#C4C5CB] uppercase transition-colors hover:text-[#FFFFFF]"
             )}
           >
             East Asia
@@ -110,7 +110,7 @@ export function MobileMenu() {
             }
             className={mobileLinkClass(
               "/collections/connoisseurs-collection",
-              "text-sm tracking-[0.16em] text-[#A8A29A] uppercase transition-colors hover:text-[#F2EFE9]"
+              "text-sm tracking-[0.16em] text-[#C4C5CB] uppercase transition-colors hover:text-[#FFFFFF]"
             )}
           >
             Connoisseur&apos;s Collection
@@ -121,7 +121,7 @@ export function MobileMenu() {
             aria-current={pathname === "/collections/sold-archive" ? "page" : undefined}
             className={mobileLinkClass(
               "/collections/sold-archive",
-              "text-sm tracking-[0.16em] text-[#A8A29A] uppercase transition-colors hover:text-[#F2EFE9]"
+              "text-sm tracking-[0.16em] text-[#C4C5CB] uppercase transition-colors hover:text-[#FFFFFF]"
             )}
           >
             Sold Archive
@@ -133,7 +133,7 @@ export function MobileMenu() {
             aria-current={pathname === "/about" ? "page" : undefined}
             className={mobileLinkClass(
               "/about",
-              "text-xs tracking-[0.16em] text-[#A8A29A] uppercase transition-colors hover:text-[#F2EFE9]"
+              "text-xs tracking-[0.16em] text-[#C4C5CB] uppercase transition-colors hover:text-[#FFFFFF]"
             )}
           >
             About
@@ -144,7 +144,7 @@ export function MobileMenu() {
             aria-current={pathname === "/shipping-returns" ? "page" : undefined}
             className={mobileLinkClass(
               "/shipping-returns",
-              "text-xs tracking-[0.16em] text-[#A8A29A] uppercase transition-colors hover:text-[#F2EFE9]"
+              "text-xs tracking-[0.16em] text-[#C4C5CB] uppercase transition-colors hover:text-[#FFFFFF]"
             )}
           >
             Shipping &amp; Returns
@@ -155,14 +155,14 @@ export function MobileMenu() {
             aria-current={pathname === "/contact" ? "page" : undefined}
             className={mobileLinkClass(
               "/contact",
-              "text-xs tracking-[0.16em] text-[#A8A29A] uppercase transition-colors hover:text-[#F2EFE9]"
+              "text-xs tracking-[0.16em] text-[#C4C5CB] uppercase transition-colors hover:text-[#FFFFFF]"
             )}
           >
             Contact
           </Link>
         </nav>
 
-        <div className="space-y-4 border-t border-white/10 pt-4">
+        <div className="space-y-4 border-t border-[#C4C5CB]/20 pt-4">
           <div className="flex items-center justify-center gap-4">
             <button
               type="button"
@@ -170,7 +170,7 @@ export function MobileMenu() {
                 close();
                 setIsSearchOpen(true);
               }}
-              className="rounded-full border border-white/25 px-4 py-1.5 text-[10px] tracking-[0.14em] uppercase transition-colors hover:border-[#F2EFE9] active:scale-[0.98]"
+              className="rounded-full border border-white/25 px-4 py-1.5 text-[10px] tracking-[0.14em] uppercase transition-colors hover:border-[#FFFFFF] active:scale-[0.98]"
             >
               Search
             </button>
@@ -180,7 +180,7 @@ export function MobileMenu() {
                 close();
                 setIsCartOpen(true);
               }}
-              className="rounded-full border border-white/25 px-4 py-1.5 text-[10px] tracking-[0.14em] uppercase transition-colors hover:border-[#F2EFE9] active:scale-[0.98]"
+              className="rounded-full border border-white/25 px-4 py-1.5 text-[10px] tracking-[0.14em] uppercase transition-colors hover:border-[#FFFFFF] active:scale-[0.98]"
             >
               Bag ({cart.length})
             </button>
@@ -194,8 +194,8 @@ export function MobileMenu() {
                 onClick={() => setCurrency(code)}
                 className={`px-2 py-0.5 transition-colors ${
                   currency === code
-                    ? "border border-[#F2EFE9]/50 text-[#F2EFE9]"
-                    : "text-[#A8A29A] hover:text-[#F2EFE9]"
+                    ? "border border-[#FFFFFF]/50 text-[#FFFFFF]"
+                    : "text-[#C4C5CB] hover:text-[#FFFFFF]"
                 }`}
               >
                 {code}

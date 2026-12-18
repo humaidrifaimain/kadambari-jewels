@@ -8,22 +8,22 @@ import { HomeNewPiecesCarousel } from "@/components/HomeNewPiecesCarousel";
 
 export default function HomePage() {
   return (
-    <div className="min-h-screen bg-[#0D0C0B] text-[#F2EFE9]">
+    <div className="min-h-screen bg-[#070707] text-[#FFFFFF]">
       <Header />
 
       <main>
         <HomeHero />
 
         {/* 2. Atmospheric Temple & Gold Banner */}
-        <section className="relative h-[220px] w-full overflow-hidden border-y border-white/[0.06] sm:h-[260px] md:h-[310px]">
+        <section className="relative h-[220px] w-full overflow-hidden border-y border-[#C4C5CB]/15 sm:h-[260px] md:h-[310px]">
           <img
             src="/images/banner-temple-gold.jpg"
             alt="Classical temple colonnade with antique gold necklaces"
             className="absolute inset-0 h-full w-full object-cover object-center opacity-75"
           />
-          <div className="absolute inset-0 bg-[#0D0C0B]/45" />
+          <div className="absolute inset-0 bg-[#070707]/45" />
           <div className="relative z-10 mx-auto flex h-full max-w-[1200px] items-center justify-end px-6 text-left md:px-12">
-            <p className="max-w-[200px] text-[11px] md:max-w-[430px] font-light leading-[1.65] tracking-[0.12em] text-[#F2EFE9] uppercase sm:text-[14px] md:text-[16px]">
+            <p className="max-w-[200px] text-[11px] md:max-w-[430px] font-light leading-[1.65] tracking-[0.12em] text-[#FFFFFF] uppercase sm:text-[14px] md:text-[16px]">
               PRESERVING THE ETERNAL BEAUTY OF ANTIQUITY THROUGH ONE-OF-A-KIND
               HEIRLOOM JEWELRY AND ADORNMENT.
             </p>
@@ -39,13 +39,13 @@ export default function HomePage() {
               className="vignette-mask h-full w-full object-cover"
             />
           </div>
-          <p className="text-[14px] font-light leading-[1.7] tracking-[0.06em] text-[#F2EFE9] uppercase sm:text-[17px] md:text-[21px]">
-            <span className="font-script mr-1.5 text-[30px] leading-none normal-case text-[#C96B52] sm:text-[36px] md:text-[42px]">
+          <p className="text-[14px] font-light leading-[1.7] tracking-[0.06em] text-[#FFFFFF] uppercase sm:text-[17px] md:text-[21px]">
+            <span className="font-script mr-1.5 text-[30px] leading-none normal-case text-[#D4C08B] sm:text-[36px] md:text-[42px]">
               The
             </span>
             ART OF HEIRLOOM ADORNMENT, CURATED ACROSS 30 ONE-OF-A-KIND
             PIECES, IS ONE OF THE MOST ENDURING FORMS OF
-            <span className="font-script ml-1.5 text-[30px] leading-none normal-case text-[#C96B52] sm:text-[36px] md:text-[42px]">
+            <span className="font-script ml-1.5 text-[30px] leading-none normal-case text-[#D4C08B] sm:text-[36px] md:text-[42px]">
               craft.
             </span>
           </p>

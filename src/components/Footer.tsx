@@ -29,16 +29,16 @@ export function Footer() {
   };
 
   return (
-    <footer className="w-full border-t border-white/[0.08] bg-[#0D0C0B] py-12 md:py-16">
+    <footer className="w-full border-t border-[#C4C5CB]/20 bg-[#070707] py-12 md:py-16">
       <div className="footer-composition mx-auto grid max-w-[1440px] items-center gap-x-5 gap-y-9 px-6 md:gap-x-12 md:px-10">
         {/* Navigation links */}
         <div className="footer-directory">
-          <ul className="space-y-1.5 text-[11px] leading-relaxed text-[#A8A29A]">
+          <ul className="space-y-1.5 text-[11px] leading-relaxed text-[#C4C5CB]">
             {FOOTER_LINKS.map((link) => (
               <li key={link.href}>
                 <Link
                   href={link.href}
-                  className="transition-colors hover:text-[#F2EFE9]"
+                  className="transition-colors hover:text-[#FFFFFF]"
                 >
                   {link.label}
                 </Link>
@@ -73,14 +73,14 @@ export function Footer() {
 
         {/* Right column: Contact us + Newsletter */}
         <div className="footer-contact flex flex-col items-start md:items-end md:text-right">
-          <h2 className="font-script text-[34px] leading-none text-[#C96B52] md:text-[40px]">
+          <h2 className="font-script text-[34px] leading-none text-[#D4C08B] md:text-[40px]">
             Contact us
           </h2>
-          <div className="mt-3 space-y-1 text-[10px] tracking-[0.04em] text-[#A8A29A]">
+          <div className="mt-3 space-y-1 text-[10px] tracking-[0.04em] text-[#C4C5CB]">
             <p>
               <a
                 href="mailto:inquiries@kadambari.com"
-                className="transition-colors hover:text-[#F2EFE9]"
+                className="transition-colors hover:text-[#FFFFFF]"
               >
                 inquiries@kadambari.com
               </a>
@@ -90,7 +90,7 @@ export function Footer() {
                 href="https://wa.me/8004098697"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="transition-colors hover:text-[#F2EFE9]"
+                className="transition-colors hover:text-[#FFFFFF]"
               >
                 +800 409 8697 or WhatsApp
               </a>
@@ -102,10 +102,10 @@ export function Footer() {
             className="mt-6 w-full max-w-[260px]"
             aria-label="Email newsletter sign-up"
           >
-            <p className="mb-2 text-[9px] tracking-[0.14em] text-[#A8A29A]/85 uppercase">
+            <p className="mb-2 text-[9px] tracking-[0.14em] text-[#C4C5CB]/85 uppercase">
               Email newsletter sign-up
             </p>
-            <div className="flex items-center border-b border-white/25 pb-1.5 transition-colors focus-within:border-[#F2EFE9]/70">
+            <div className="flex items-center border-b border-white/25 pb-1.5 transition-colors focus-within:border-[#FFFFFF]/70">
               <input
                 type="email"
                 aria-label="Email address"
@@ -116,18 +116,18 @@ export function Footer() {
                   if (prepared) setPrepared(false);
                 }}
                 placeholder="Enter your email"
-                className="w-full bg-transparent text-[11px] text-[#F2EFE9] placeholder-[#A8A29A]/70 focus:outline-none"
+                className="w-full bg-transparent text-[11px] text-[#FFFFFF] placeholder-[#C4C5CB]/70 focus:outline-none"
               />
               <button
                 type="submit"
                 aria-label="Subscribe to newsletter"
-                className="ml-2 text-xs text-[#F2EFE9]/80 transition-colors hover:text-[#C96B52] active:scale-95"
+                className="ml-2 text-xs text-[#FFFFFF]/80 transition-colors hover:text-[#D4C08B] active:scale-95"
               >
                 →
               </button>
             </div>
             {prepared && (
-              <p role="status" className="mt-2 text-[10px] text-[#C96B52]">
+              <p role="status" className="mt-2 text-[10px] text-[#D4C08B]">
                 Send the draft from your email app to request an invitation.
               </p>
             )}

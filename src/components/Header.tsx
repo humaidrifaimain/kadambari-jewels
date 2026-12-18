@@ -26,12 +26,12 @@ export function Header({ variant = "default" }: HeaderProps) {
   const navLinkClass = (active: boolean) =>
     `border-b pb-1 text-[11px] tracking-[0.04em] transition-colors ${
       active
-        ? "border-[#F2EFE9] text-[#F2EFE9]"
-        : "border-transparent text-[#F2EFE9]/85 hover:text-[#F2EFE9]"
+        ? "border-[#FFFFFF] text-[#FFFFFF]"
+        : "border-transparent text-[#FFFFFF]/85 hover:text-[#FFFFFF]"
     }`;
 
   return (
-    <header className="sticky top-0 z-40 w-full border-b border-white/[0.08] bg-[#0D0C0B]">
+    <header className="sticky top-0 z-40 w-full border-b border-[#C4C5CB]/20 bg-[#070707]">
       <div className="mx-auto flex h-14 max-w-[1440px] items-center justify-between px-5 md:px-10">
         {/* Mobile Layout */}
         {isDetail ? (
@@ -40,7 +40,7 @@ export function Header({ variant = "default" }: HeaderProps) {
               type="button"
               onClick={() => setIsMobileMenuOpen(true)}
               aria-label="Open navigation menu"
-              className="flex h-8 w-8 items-center justify-start text-[#F2EFE9] transition-opacity active:opacity-70 md:hidden"
+              className="flex h-8 w-8 items-center justify-start text-[#FFFFFF] transition-opacity active:opacity-70 md:hidden"
             >
               <svg
                 width="18"
@@ -90,7 +90,7 @@ export function Header({ variant = "default" }: HeaderProps) {
               type="button"
               onClick={() => setIsMobileMenuOpen(true)}
               aria-label="Open navigation menu"
-              className="flex h-8 w-8 items-center justify-end text-[#F2EFE9] transition-opacity active:opacity-70 md:hidden"
+              className="flex h-8 w-8 items-center justify-end text-[#FFFFFF] transition-opacity active:opacity-70 md:hidden"
             >
               <svg
                 width="18"
@@ -159,12 +159,12 @@ export function Header({ variant = "default" }: HeaderProps) {
           </Link>
 
           {showUtilities && (
-            <div className="ml-1 flex items-center gap-4 border-l border-white/10 pl-5">
+            <div className="ml-1 flex items-center gap-4 border-l border-[#C4C5CB]/20 pl-5">
               <button
                 type="button"
                 onClick={() => setIsSearchOpen(true)}
                 aria-label="Search pieces"
-                className="text-[#F2EFE9]/85 transition-colors hover:text-[#F2EFE9] active:scale-95"
+                className="text-[#FFFFFF]/85 transition-colors hover:text-[#FFFFFF] active:scale-95"
               >
                 <svg
                   width="14"
@@ -183,7 +183,7 @@ export function Header({ variant = "default" }: HeaderProps) {
                 type="button"
                 onClick={() => setIsCartOpen(true)}
                 aria-label="Open cart"
-                className="relative text-[#F2EFE9]/85 transition-colors hover:text-[#F2EFE9] active:scale-95"
+                className="relative text-[#FFFFFF]/85 transition-colors hover:text-[#FFFFFF] active:scale-95"
               >
                 <svg
                   width="15"
@@ -199,7 +199,7 @@ export function Header({ variant = "default" }: HeaderProps) {
                   <path d="M2 3H5L7.6 15.2H19.4L21.5 7H6.2" />
                 </svg>
                 {cart.length > 0 && (
-                  <span className="absolute -top-1.5 -right-2 flex h-3.5 w-3.5 items-center justify-center rounded-full bg-[#C96B52] text-[8px] font-medium text-[#0D0C0B]">
+                  <span className="absolute -top-1.5 -right-2 flex h-3.5 w-3.5 items-center justify-center rounded-full bg-[#D4C08B] text-[8px] font-medium text-[#070707]">
                     {cart.length}
                   </span>
                 )}

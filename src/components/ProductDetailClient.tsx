@@ -29,23 +29,23 @@ export function ProductDetailClient({
       {/* Breadcrumb */}
       <nav
         aria-label="Breadcrumb"
-        className="mb-6 hidden items-center gap-2 text-[9px] tracking-[0.14em] text-[#A8A29A] uppercase md:flex"
+        className="mb-6 hidden items-center gap-2 text-[9px] tracking-[0.14em] text-[#C4C5CB] uppercase md:flex"
       >
         <Link
           href="/collections"
-          className="transition-colors hover:text-[#F2EFE9]"
+          className="transition-colors hover:text-[#FFFFFF]"
         >
           COLLECTIONS
         </Link>
         <span>/</span>
         <Link
           href={`/collections/${product.collection}`}
-          className="transition-colors hover:text-[#F2EFE9]"
+          className="transition-colors hover:text-[#FFFFFF]"
         >
           {collectionName}
         </Link>
         <span>/</span>
-        <span className="text-[#F2EFE9]">{fullDisplayTitle}</span>
+        <span className="text-[#FFFFFF]">{fullDisplayTitle}</span>
       </nav>
 
       {/* 2-Column Product Hero */}
@@ -62,37 +62,37 @@ export function ProductDetailClient({
 
         {/* Right: Metadata, CTAs, Policies, Specifications */}
         <div className="md:col-span-6">
-          <span className="inline-block rounded-full border border-[#F2EFE9]/35 px-3.5 py-1 text-[8px] tracking-[0.16em] text-[#F2EFE9]/90 uppercase">
+          <span className="inline-block rounded-full border border-[#FFFFFF]/35 px-3.5 py-1 text-[8px] tracking-[0.16em] text-[#FFFFFF]/90 uppercase">
             {product.sold ? "SOLD · ARCHIVE PIECE" : "ONE OF A KIND"}
           </span>
 
           <h1 className="hero-type-in mt-3.5">
             {product.scriptTitle && (
-              <span className="font-script block text-[44px] leading-[0.9] text-[#C96B52] md:text-[clamp(54px,6vw,86px)]">
+              <span className="font-script block text-[44px] leading-[0.9] text-[#D4C08B] md:text-[clamp(54px,6vw,86px)]">
                 {product.scriptTitle}
               </span>
             )}
-            <span className="mt-1 block max-w-[18ch] text-[clamp(27px,7.6vw,34px)] font-light leading-[1.04] tracking-[0.04em] text-[#F2EFE9] uppercase md:text-[clamp(36px,5.1vw,84px)]">
+            <span className="mt-1 block max-w-[18ch] text-[clamp(27px,7.6vw,34px)] font-light leading-[1.04] tracking-[0.04em] text-[#FFFFFF] uppercase md:text-[clamp(36px,5.1vw,84px)]">
               {title}
             </span>
           </h1>
 
-          <p className="mt-4 text-[14px] tracking-[0.04em] text-[#F2EFE9]">
+          <p className="mt-4 text-[14px] tracking-[0.04em] text-[#D4C08B]">
             {product.sold ? "SOLD" : formatPrice(product.priceUsd, true)}
           </p>
-          <p className="mt-0.5 text-[10px] text-[#A8A29A]">{product.era}</p>
+          <p className="mt-0.5 text-[10px] text-[#C4C5CB]">{product.era}</p>
 
           {/* Action Buttons */}
           <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:items-center">
             {product.sold ? (
-              <span className="inline-flex items-center justify-center rounded-full border border-white/20 px-7 py-2.5 text-[9px] tracking-[0.18em] text-[#A8A29A] uppercase">
+              <span className="inline-flex items-center justify-center rounded-full border border-white/20 px-7 py-2.5 text-[9px] tracking-[0.18em] text-[#C4C5CB] uppercase">
                 ARCHIVED · NO LONGER AVAILABLE
               </span>
             ) : (
               <button
                 type="button"
                 onClick={() => addToCart(product)}
-                className="inline-flex flex-1 items-center justify-center rounded-full bg-[#F0ECE4] px-6 py-2.5 text-[9px] font-medium tracking-[0.18em] text-[#0D0C0B] uppercase transition-[opacity,transform] duration-150 ease-[cubic-bezier(0.23,1,0.32,1)] hover:opacity-90 active:scale-[0.98]"
+                className="inline-flex flex-1 items-center justify-center rounded-full bg-[#D4C08B] px-6 py-2.5 text-[9px] font-medium tracking-[0.18em] text-[#070707] uppercase transition-[opacity,transform] duration-150 ease-[cubic-bezier(0.23,1,0.32,1)] hover:opacity-90 active:scale-[0.98]"
               >
                 ADD TO CART
               </button>
@@ -102,14 +102,14 @@ export function ProductDetailClient({
               href={whatsappHref}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex flex-1 items-center justify-center rounded-full border border-[#F2EFE9]/40 px-6 py-2.5 text-[9px] tracking-[0.18em] text-[#F2EFE9] uppercase transition-[border-color,background-color,transform] duration-150 ease-[cubic-bezier(0.23,1,0.32,1)] hover:border-[#F2EFE9] hover:bg-[#F2EFE9]/10 active:scale-[0.98]"
+              className="inline-flex flex-1 items-center justify-center rounded-full border border-[#FFFFFF]/40 px-6 py-2.5 text-[9px] tracking-[0.18em] text-[#FFFFFF] uppercase transition-[border-color,background-color,transform] duration-150 ease-[cubic-bezier(0.23,1,0.32,1)] hover:border-[#FFFFFF] hover:bg-[#FFFFFF]/10 active:scale-[0.98]"
             >
               INQUIRE ON WHATSAPP
             </a>
           </div>
 
           {/* 3 Policy Rows */}
-          <ul className="mt-6 space-y-2.5 text-[10px] text-[#A8A29A]">
+          <ul className="mt-6 space-y-2.5 text-[10px] text-[#C4C5CB]">
             <li className="flex items-center gap-2.5">
               <svg
                 width="13"
@@ -127,7 +127,7 @@ export function ProductDetailClient({
               </svg>
               <Link
                 href="/shipping-returns"
-                className="transition-colors hover:text-[#F2EFE9]"
+                className="transition-colors hover:text-[#FFFFFF]"
               >
                 Shipping &amp; Insured Delivery
               </Link>
@@ -147,7 +147,7 @@ export function ProductDetailClient({
               </svg>
               <Link
                 href="/shipping-returns"
-                className="transition-colors hover:text-[#F2EFE9]"
+                className="transition-colors hover:text-[#FFFFFF]"
               >
                 Returns &amp; Escrow Policy
               </Link>
@@ -167,7 +167,7 @@ export function ProductDetailClient({
               </svg>
               <Link
                 href="/about"
-                className="transition-colors hover:text-[#F2EFE9]"
+                className="transition-colors hover:text-[#FFFFFF]"
               >
                 Certificate of Authenticity
               </Link>
@@ -175,44 +175,44 @@ export function ProductDetailClient({
           </ul>
 
           {/* Specifications Table (Metafields) */}
-          <div className="mt-8 border border-white/15 text-[10px]">
-            <div className="grid grid-cols-1 divide-y divide-white/15 sm:grid-cols-2 sm:divide-x sm:divide-y-0">
+          <div className="mt-8 border border-[#C4C5CB]/25 text-[10px]">
+            <div className="grid grid-cols-1 divide-y divide-[#C4C5CB]/25 sm:grid-cols-2 sm:divide-x sm:divide-y-0">
               <div className="p-3.5">
-                <span className="block text-[9px] text-[#A8A29A]">Origin</span>
-                <span className="mt-1 block text-[#F2EFE9]">
+                <span className="block text-[9px] text-[#C4C5CB]">Origin</span>
+                <span className="mt-1 block text-[#FFFFFF]">
                   {product.specs.origin}
                 </span>
               </div>
               <div className="p-3.5">
-                <span className="block text-[9px] text-[#A8A29A]">
+                <span className="block text-[9px] text-[#C4C5CB]">
                   Materials
                 </span>
-                <span className="mt-1 block text-[#F2EFE9]">
+                <span className="mt-1 block text-[#FFFFFF]">
                   {product.specs.materials}
                 </span>
               </div>
             </div>
 
-            <div className="grid grid-cols-1 divide-y divide-white/15 border-t border-white/15 sm:grid-cols-2 sm:divide-x sm:divide-y-0">
+            <div className="grid grid-cols-1 divide-y divide-[#C4C5CB]/25 border-t border-[#C4C5CB]/25 sm:grid-cols-2 sm:divide-x sm:divide-y-0">
               <div className="p-3.5">
-                <span className="block text-[9px] text-[#A8A29A]">
+                <span className="block text-[9px] text-[#C4C5CB]">
                   Dimensions
                 </span>
-                <span className="mt-1 block text-[#F2EFE9]">
+                <span className="mt-1 block text-[#FFFFFF]">
                   {product.specs.dimensions}
                 </span>
               </div>
               <div className="p-3.5">
-                <span className="block text-[9px] text-[#A8A29A]">Weight</span>
-                <span className="mt-1 block text-[#F2EFE9]">
+                <span className="block text-[9px] text-[#C4C5CB]">Weight</span>
+                <span className="mt-1 block text-[#FFFFFF]">
                   {product.specs.weight}
                 </span>
               </div>
             </div>
 
-            <div className="border-t border-white/15 p-3.5">
-              <span className="block text-[9px] text-[#A8A29A]">Condition</span>
-              <span className="mt-1 block text-[#F2EFE9]">
+            <div className="border-t border-[#C4C5CB]/25 p-3.5">
+              <span className="block text-[9px] text-[#C4C5CB]">Condition</span>
+              <span className="mt-1 block text-[#FFFFFF]">
                 {product.specs.condition}
               </span>
             </div>

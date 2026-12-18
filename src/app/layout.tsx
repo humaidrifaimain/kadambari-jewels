@@ -1,5 +1,10 @@
 import type { Metadata } from "next";
-import { Inter, Pinyon_Script, Cormorant_Garamond } from "next/font/google";
+import {
+  Alegreya_Sans,
+  Buenard,
+  Cormorant_Garamond,
+  Pinyon_Script,
+} from "next/font/google";
 import "./globals.css";
 import { StoreProvider } from "@/context/StoreContext";
 import { CartDrawer } from "@/components/CartDrawer";
@@ -7,10 +12,16 @@ import { SearchModal } from "@/components/SearchModal";
 import { ScrollReveals } from "@/components/ScrollReveals";
 import { MobileMenu } from "@/components/MobileMenu";
 
-const inter = Inter({
+const alegreyaSans = Alegreya_Sans({
   subsets: ["latin"],
-  weight: ["300", "400", "500"],
-  variable: "--font-inter",
+  weight: ["300", "400", "500", "700"],
+  variable: "--font-alegreya-sans",
+});
+
+const buenard = Buenard({
+  subsets: ["latin"],
+  weight: ["400", "700"],
+  variable: "--font-buenard",
 });
 
 const pinyonScript = Pinyon_Script({
@@ -40,9 +51,9 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${inter.variable} ${pinyonScript.variable} ${cormorant.variable}`}
+      className={`${alegreyaSans.variable} ${buenard.variable} ${pinyonScript.variable} ${cormorant.variable}`}
     >
-      <body className="min-h-screen bg-[#0D0C0B] text-[#F2EFE9] antialiased">
+      <body className="min-h-screen bg-[#070707] text-[#FFFFFF] antialiased">
         <StoreProvider>
           {children}
           <CartDrawer />
