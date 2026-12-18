@@ -8,8 +8,8 @@ export function HomeHero() {
       <div className="home-hero__portrait">
         <img
           src={heroCutout}
-          width={784}
-          height={1104}
+          width={516}
+          height={981}
           fetchPriority="high"
           alt="Three models wearing Kadambari antique silver and heirloom jewelry"
         />
@@ -18,8 +18,7 @@ export function HomeHero() {
       <h1 id="home-hero-title" className="home-hero__title">
         <span className="home-hero__timeless font-script hero-type-in">Timeless</span>{" "}
         <span className="home-hero__antiquity hero-type-in">Antiquity</span>{" "}
-        <span className="home-hero__inthe hero-type-in">in the</span>{" "}
-        <span className="home-hero__modern hero-type-in">modern</span>{" "}
+        <span className="home-hero__modern hero-type-in">in the modern</span>{" "}
         <span className="home-hero__era font-script hero-type-in">era</span>
       </h1>
 

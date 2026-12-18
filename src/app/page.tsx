@@ -14,12 +14,12 @@ export default function HomePage() {
       <main>
         <HomeHero />
 
-        {/* 2. Client Option 1 Home Page Banner (full-bleed, no side borders) */}
+        {/* 2. Client Option 1 Home Page Banner (smoke-faded sides, no hard borders) */}
         <section className="relative w-full overflow-hidden bg-[#070707]">
           <img
             src="/images/banner-home-option-1.png"
             alt="A Treasured Past, Reborn — Kadambari antique heirloom necklaces"
-            className="block h-auto w-full object-cover"
+            className="mx-auto block h-auto w-full max-w-[1440px] object-contain [mask-image:linear-gradient(90deg,transparent,black_12%,black_88%,transparent)]"
           />
         </section>
 
