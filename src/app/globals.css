@@ -249,37 +249,45 @@ html:has(dialog[open]) { overflow: hidden; }
   color: var(--accent-script);
 }
 
-.home-hero__antiquity, .home-hero__modern {
+.home-hero__antiquity, .home-hero__inthe, .home-hero__modern {
   color: var(--text-primary);
   font-family: var(--font-buenard), "Buenard", Georgia, serif;
   font-weight: 400;
-  letter-spacing: -0.035em;
+  letter-spacing: -0.03em;
   text-transform: uppercase;
   text-shadow: 0 2px 18px #070707;
 }
 
 .home-hero__timeless {
-  top: 14%;
-  left: 2.5%;
-  font-size: clamp(78px, 11.6vw, 164px);
+  top: 15%;
+  left: 3%;
+  font-size: clamp(66px, 9.6vw, 148px);
 }
 
 .home-hero__antiquity {
-  top: 21%;
-  right: 2.3%;
-  font-size: clamp(42px, 7.4vw, 107px);
+  top: 19%;
+  right: 3%;
+  font-size: clamp(34px, 5.8vw, 92px);
+}
+
+.home-hero__inthe {
+  top: 40%;
+  left: 4%;
+  font-size: clamp(34px, 5.8vw, 92px);
 }
 
 .home-hero__modern {
-  top: 39%;
-  left: 6.7%;
-  font-size: clamp(39px, 8.5vw, 119px);
+  top: 40%;
+  right: 3%;
+  left: auto;
+  font-size: clamp(34px, 5.8vw, 92px);
 }
 
 .home-hero__era {
-  top: 51%;
-  left: 69%;
-  font-size: clamp(62px, 10vw, 140px);
+  top: 55%;
+  right: 8%;
+  left: auto;
+  font-size: clamp(56px, 8.6vw, 132px);
 }
 
 .home-hero__caption {
@@ -323,8 +331,9 @@ html:has(dialog[open]) { overflow: hidden; }
   overflow: hidden;
   display: grid;
   grid-template-rows: auto 1fr auto;
-  min-height: clamp(495px, 55vw, 825px);
-  max-width: 1440px;
+  width: 100%;
+  max-width: none;
+  min-height: max(580px, calc(100svh - 96px));
   margin-inline: auto;
   padding: clamp(45px, 7.9vw, 124px) 20px clamp(24px, 5.2vw, 76px);
   background: radial-gradient(ellipse at 72% 41%, #272119, var(--bg-primary) 70%);
@@ -461,26 +470,33 @@ html:has(dialog[open]) { overflow: hidden; }
   .home-hero__timeless {
     top: 3.5%;
     left: 6%;
-    font-size: clamp(57px, 17vw, 100px);
+    font-size: clamp(54px, 15vw, 92px);
   }
 
   .home-hero__antiquity {
-    top: 12.5%;
-    right: 7%;
-    font-size: clamp(29px, 9vw, 55px);
+    top: 10.5%;
+    right: 6%;
+    font-size: clamp(26px, 8vw, 48px);
+  }
+
+  .home-hero__inthe {
+    top: 18%;
+    left: 6%;
+    font-size: clamp(26px, 8vw, 48px);
   }
 
   .home-hero__modern {
-    top: 18.4%;
-    left: 6%;
-    font-size: clamp(27px, 8.1vw, 53px);
+    top: 18%;
+    right: 6%;
+    left: auto;
+    font-size: clamp(26px, 8vw, 48px);
   }
 
   .home-hero__era {
-    top: 21.7%;
+    top: 23.5%;
     right: 8%;
     left: auto;
-    font-size: clamp(43px, 13vw, 83px);
+    font-size: clamp(42px, 12vw, 78px);
   }
 
   .home-hero__caption { justify-content: center; bottom: 10%; }
@@ -534,24 +550,26 @@ html:has(dialog[open]) { overflow: hidden; }
   grid-row: 2;
 }
 .collection-hero[data-hero="about"] {
-  min-height: clamp(520px, 51vw, 760px);
-  grid-template-rows: 1fr auto auto 1fr;
-  padding: 45px 6%;
-  text-align: left;
+  width: 100%;
+  max-width: none;
+  min-height: max(580px, calc(100svh - 96px));
+  grid-template-rows: auto 1fr auto;
+  padding: clamp(56px, 7vw, 108px) 20px clamp(32px, 5vw, 68px);
+  text-align: center;
   background: var(--bg-primary);
 }
 .collection-hero[data-hero="about"] .collection-hero__title {
-  grid-row: 2;
-  justify-items: start;
+  grid-row: 1;
+  justify-items: center;
 }
 .collection-hero[data-hero="about"] .collection-hero__title > :last-child {
-  font-size: clamp(32px, 5.8vw, 84px);
+  font-size: clamp(32px, 7.6vw, 110px);
   text-transform: uppercase;
-  max-width: 12ch;
+  max-width: none;
 }
 .collection-hero[data-hero="about"] .collection-hero__image {
   inset: 0;
-  mask-image: linear-gradient(#000 80%, transparent 100%);
+  mask-image: linear-gradient(180deg, #000 84%, transparent 100%);
 }
 .collection-hero[data-hero="about"] .collection-hero__image img {
   position: absolute;
@@ -559,12 +577,13 @@ html:has(dialog[open]) { overflow: hidden; }
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: 65% 54%;
-  mask-image: linear-gradient(90deg, transparent 12%, #000 52%);
+  object-position: center;
+  mask-image: none;
 }
 .collection-hero[data-hero="about"] .collection-hero__caption {
-  justify-self: start;
-  max-width: 30ch;
+  grid-row: 3;
+  justify-self: center;
+  max-width: 48ch;
   margin-top: 18px;
 }
 .collection-hero[data-hero="about"] .collection-hero__caption p {
@@ -766,46 +785,51 @@ html:has(dialog[open]) { overflow: hidden; }
   pointer-events: none;
 }
 
-/* Natural photo ratio sets the frame. Never cover-crop the collection/archive artwork. */
+/* Full-bleed full-screen collection hero without left/right side borders. */
 .collection-hero--framed {
-  display: block;
-  min-height: 0;
-  overflow: visible;
-  padding: clamp(37px, 4.8vw, 69px) clamp(10px, 3vw, 45px) clamp(35px, 4.2vw, 60px);
+  display: grid;
+  grid-template-rows: 1fr auto;
+  width: 100%;
+  max-width: none;
+  min-height: max(580px, calc(100svh - 96px));
+  overflow: hidden;
+  padding: 0;
 }
 .collection-hero__stage {
   position: relative;
   isolation: isolate;
   container-type: inline-size;
-  width: min(100%, 1080px);
+  width: 100%;
+  max-width: none;
   margin-inline: auto;
 }
 
 .collection-hero__photo {
   display: block;
   width: 100%;
-  height: auto;
-  mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent),
-    linear-gradient(180deg, transparent, #000 12%, #000 94%, transparent);
-  mask-composite: intersect;
+  height: 100%;
+  min-height: max(580px, calc(100svh - 96px));
+  object-fit: cover;
+  object-position: center;
+  mask-image: linear-gradient(180deg, #000 84%, transparent 100%);
 }
 
 .collection-hero__stage .collection-hero__title {
   position: absolute;
-  inset: -1% 0 auto;
+  inset: 5% 0 auto;
   z-index: 1;
   line-height: 0.86;
-  text-shadow: 0 2px 18px rgb(13 12 11 / 52%);
+  text-shadow: 0 2px 18px rgb(7 7 7 / 60%);
 }
 .collection-hero__stage .collection-hero__title > :first-child {
-  font-size: clamp(39px, 13.3cqw, 144px);
+  font-size: clamp(44px, 11vw, 152px);
 }
 .collection-hero__stage .collection-hero__title > :last-child {
-  font-size: clamp(25px, 8.9cqw, 96px);
+  font-size: clamp(28px, 7.6vw, 108px);
 }
 
 .collection-hero__stage[data-subject="regional-pedestal"] .collection-hero__title {
-  top: -7%;
+  top: 4%;
 }
 
 .hero-foreground {
@@ -818,7 +842,9 @@ html:has(dialog[open]) { overflow: hidden; }
 .hero-foreground img {
   display: block;
   width: 100%;
-  height: auto;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
 }
 .collection-hero__stage .hero-foreground img {
   /* Paint the objects only near the lettering. The full photo below never gets clipped. */
@@ -827,7 +853,9 @@ html:has(dialog[open]) { overflow: hidden; }
 
 .collection-hero--framed .collection-hero__caption {
   position: relative;
-  margin: -0.4em auto 0;
+  z-index: 3;
+  margin: -5.2rem auto 0;
+  padding: 0 20px clamp(24px, 4vw, 44px);
 }
 .collection-hero--framed .collection-hero__caption p {
   max-width: min(53ch, 100%);

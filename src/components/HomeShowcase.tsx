@@ -1,6 +1,6 @@
 "use client";
 
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { PieceImageTransition } from "./PieceImageTransition";
 
@@ -23,6 +23,7 @@ function at<T>(items: T[], position: number) {
 
 export function HomeShowcase({ kind, items, initialIndex = 0 }: ShowcaseProps) {
   const [position, setPosition] = useState(initialIndex);
+  const [paused, setPaused] = useState(false);
   const nextRef = useRef<HTMLButtonElement>(null);
   const touchStart = useRef<{ x: number; y: number } | null>(null);
   const suppressClick = useRef(false);
@@ -32,6 +33,16 @@ export function HomeShowcase({ kind, items, initialIndex = 0 }: ShowcaseProps) {
   const count = items.length;
   const move = (step: number) => setPosition((index) => index + step);
 
+  useEffect(() => {
+    if (count < 2 || paused) return;
+    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)");
+    if (reduce.matches) return;
+    const timer = window.setInterval(() => {
+      setPosition((index) => index + 1);
+    }, 3800);
+    return () => window.clearInterval(timer);
+  }, [count, paused]);
+
   if (!active) return null;
 
   return (
@@ -40,6 +51,10 @@ export function HomeShowcase({ kind, items, initialIndex = 0 }: ShowcaseProps) {
       data-showcase={kind}
       data-count={count}
       aria-label={title}
+      onMouseEnter={() => setPaused(true)}
+      onMouseLeave={() => setPaused(false)}
+      onFocus={() => setPaused(true)}
+      onBlur={() => setPaused(false)}
       onKeyDown={(event) => {
         if (event.altKey || event.ctrlKey || event.metaKey || count < 2) return;
         const step = event.key === "ArrowRight" ? 1 : event.key === "ArrowLeft" ? -1 : 0;

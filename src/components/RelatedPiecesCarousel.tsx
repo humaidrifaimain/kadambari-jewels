@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 import Link from "next/link";
 import { Product } from "@/data/products";
 
@@ -14,7 +14,18 @@ export function RelatedPiecesCarousel({
   collectionSlug,
 }: RelatedPiecesCarouselProps) {
   const [activeIndex, setActiveIndex] = useState(0);
+  const [paused, setPaused] = useState(false);
   const total = pieces.length;
+
+  useEffect(() => {
+    if (total < 2 || paused) return;
+    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)");
+    if (reduce.matches) return;
+    const timer = window.setInterval(() => {
+      setActiveIndex((i) => (i + 1) % total);
+    }, 3800);
+    return () => window.clearInterval(timer);
+  }, [total, paused]);
 
   if (total === 0) return null;
 
@@ -28,7 +39,13 @@ export function RelatedPiecesCarousel({
   const farRight = pieces[(activeIndex + 2) % total];
 
   return (
-    <section className="mx-auto max-w-[1440px] px-5 py-14 text-center md:px-10 md:py-20">
+    <section
+      className="mx-auto max-w-[1440px] px-5 py-14 text-center md:px-10 md:py-20"
+      onMouseEnter={() => setPaused(true)}
+      onMouseLeave={() => setPaused(false)}
+      onFocus={() => setPaused(true)}
+      onBlur={() => setPaused(false)}
+    >
       <h2 className="flex items-baseline justify-center gap-2">
         <span className="font-script text-[38px] leading-none text-[#D4C08B] md:text-[48px]">
           Related
