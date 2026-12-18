@@ -1,7 +1,6 @@
 import React from "react";
 import { notFound } from "next/navigation";
 import { Header } from "@/components/Header";
-import { CurvedBanner } from "@/components/CurvedBanner";
 import { Footer } from "@/components/Footer";
 import { ProductDetailClient } from "@/components/ProductDetailClient";
 import { RelatedPiecesCarousel } from "@/components/RelatedPiecesCarousel";
@@ -44,24 +43,13 @@ export default async function ProductDetailPage({
           collectionName={collection?.navLabel ?? "Collection"}
         />
 
-        {/* Curved Craftsmanship Banner */}
-        <CurvedBanner
-          imageSrc="/images/banner-craftsmanship.jpg"
-          imageAlt="Crafted by hand, preserved through centuries"
-          heightClassName="h-[220px] sm:h-[280px] md:h-[330px]"
-        >
-          <div className="text-center">
-            <p className="font-script text-[36px] leading-none text-[#D4C08B] sm:text-[44px] md:text-[54px]">
-              Crafted by hand,
-            </p>
-            <p className="mt-1 text-[17px] font-light tracking-[0.02em] text-[#FFFFFF] sm:text-[22px] md:text-[28px]">
-              preserved through{" "}
-              <span className="font-serif-italic text-[20px] sm:text-[26px] md:text-[32px]">
-                centuries
-              </span>
-            </p>
-          </div>
-        </CurvedBanner>
+        <section className="relative w-full overflow-hidden bg-[#070707] py-4 md:py-8">
+          <img
+            src="/images/banner-archive-page.png"
+            alt="A Treasured Past, Reborn — Kadambari antique archive pieces"
+            className="mx-auto block h-auto w-full max-w-[1488px] object-contain [mask-image:linear-gradient(90deg,transparent,black_6%,black_94%,transparent)]"
+          />
+        </section>
 
         {/* Related Pieces Carousel */}
         <RelatedPiecesCarousel

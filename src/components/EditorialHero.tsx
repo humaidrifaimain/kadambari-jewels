@@ -1,5 +1,3 @@
-import { HeroForeground } from "./HeroForeground";
-
 interface EditorialHeroProps {
   script: string;
   title: string;
@@ -50,22 +48,23 @@ export function EditorialHero({
     );
   }
 
-  const regional = image === "/images/connoisseur-pedestal.jpg";
-  const subject = regional ? "regional-pedestal" : "pedestal";
+  const isProductPiece = image.startsWith("/images/kj-products/");
 
   return (
-    <section className="collection-hero collection-hero--framed" aria-labelledby="editorial-hero-title" data-hero={variant}>
-      <div className="collection-hero__stage" data-subject={subject}>
+    <section
+      className="collection-hero collection-hero--framed"
+      aria-labelledby="editorial-hero-title"
+      data-hero={variant}
+      data-piece-hero={isProductPiece ? "true" : undefined}
+    >
+      <div className="collection-hero__stage">
         <img
           className="collection-hero__photo"
           src={image}
-          width={regional ? 1344 : 1536}
-          height={regional ? 756 : 1024}
           alt=""
           fetchPriority="high"
         />
         {heading}
-        <HeroForeground src={image} subject={subject} />
       </div>
       {caption}
     </section>

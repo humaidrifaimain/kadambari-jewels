@@ -21,13 +21,13 @@ export default function HomePage() {
           />
         </section>
 
-        <HomeCollectionsCarousel />
+        <HomeNewPiecesCarousel />
 
         <div className="mx-auto max-w-[1320px] px-5 md:px-10" aria-hidden="true">
           <div className="border-t border-[#C4C5CB]/20" />
         </div>
 
-        <HomeNewPiecesCarousel />
+        <HomeCollectionsCarousel />
 
         <section className="relative w-full overflow-hidden bg-[#070707] py-4 md:py-8">
           <img

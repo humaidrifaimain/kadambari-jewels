@@ -818,25 +818,24 @@ html:has(dialog[open]) { overflow: hidden; }
   pointer-events: none;
 }
 
-/* One-screen Collection hero with natural proportions and smoke fades on both sides. */
+/* Full-screen Collection hero with seamless edge fades and zero box borders. */
 .collection-hero--framed {
   display: grid;
   grid-template-rows: 1fr;
   width: 100%;
   max-width: none;
-  height: max(520px, calc(100svh - 96px));
-  min-height: max(520px, calc(100svh - 96px));
+  height: max(540px, calc(100svh - 96px));
+  min-height: max(540px, calc(100svh - 96px));
   max-height: calc(100svh - 96px);
   overflow: hidden;
   padding: 0;
+  background: radial-gradient(ellipse 64% 62% at 50% 54%, #1d1812 0%, #070707 74%);
 }
 .collection-hero__stage {
   position: relative;
   isolation: isolate;
-  container-type: inline-size;
-  width: min(100%, 1040px);
+  width: 100%;
   height: 100%;
-  margin-inline: auto;
   display: grid;
   place-items: center;
 }
@@ -846,10 +845,23 @@ html:has(dialog[open]) { overflow: hidden; }
   width: 100%;
   height: 100%;
   max-height: 100%;
+  object-fit: cover;
+  object-position: center 62%;
+  mask-image: linear-gradient(90deg, transparent 0%, #000 18%, #000 82%, transparent 100%),
+    linear-gradient(180deg, transparent 0%, #000 18%, #000 84%, transparent 100%);
+  mask-composite: intersect;
+}
+
+.collection-hero[data-piece-hero="true"] .collection-hero__photo {
+  width: auto;
+  max-width: min(92vw, 680px);
+  height: 82%;
+  align-self: end;
   object-fit: contain;
   object-position: center bottom;
-  mask-image: linear-gradient(90deg, transparent 0%, #000 18%, #000 82%, transparent 100%),
-    linear-gradient(180deg, transparent 0%, #000 10%, #000 86%, transparent 100%);
+  margin-bottom: clamp(44px, 6vh, 72px);
+  mask-image: radial-gradient(ellipse 72% 76% at 50% 48%, #000 52%, transparent 94%),
+    linear-gradient(180deg, transparent 0%, #000 12%, #000 82%, transparent 100%);
   mask-composite: intersect;
 }
 
@@ -858,7 +870,7 @@ html:has(dialog[open]) { overflow: hidden; }
   content: "";
   position: absolute;
   inset-block: 0;
-  width: 20%;
+  width: min(22vw, 320px);
   z-index: 2;
   pointer-events: none;
 }
@@ -873,20 +885,16 @@ html:has(dialog[open]) { overflow: hidden; }
 
 .collection-hero__stage .collection-hero__title {
   position: absolute;
-  inset: 3% 0 auto;
-  z-index: 1;
-  line-height: 0.86;
-  text-shadow: 0 2px 18px rgb(7 7 7 / 60%);
+  inset: clamp(20px, 4vh, 44px) 0 auto;
+  z-index: 3;
+  line-height: 0.88;
+  text-shadow: 0 4px 24px rgb(7 7 7 / 90%), 0 2px 10px rgb(7 7 7 / 80%);
 }
 .collection-hero__stage .collection-hero__title > :first-child {
-  font-size: clamp(39px, 12vw, 138px);
+  font-size: clamp(46px, 9.5vw, 128px);
 }
 .collection-hero__stage .collection-hero__title > :last-child {
-  font-size: clamp(25px, 8.2vw, 94px);
-}
-
-.collection-hero__stage[data-subject="regional-pedestal"] .collection-hero__title {
-  top: 2%;
+  font-size: clamp(28px, 6.6vw, 88px);
 }
 
 .hero-foreground {
