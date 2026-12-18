@@ -29,11 +29,10 @@ export function Footer() {
   };
 
   return (
-    <footer className="w-full border-t border-[#C4C5CB]/30 bg-[#070707] py-12 md:py-16">
-      <div className="footer-composition mx-auto grid max-w-[1440px] items-center gap-x-5 gap-y-9 px-6 md:gap-x-12 md:px-10">
-        {/* Navigation links */}
+    <footer className="w-full border-t border-[#C4C5CB]/30 bg-[#070707] py-14 md:py-20">
+      <div className="footer-composition mx-auto grid max-w-[1440px] items-center gap-x-6 gap-y-10 px-6 md:gap-x-14 md:px-10">
         <div className="footer-directory">
-          <ul className="space-y-1.5 text-[11px] leading-relaxed text-[#C4C5CB]">
+          <ul className="space-y-2.5 text-[15px] leading-relaxed text-[#C4C5CB] md:text-[16px]">
             {FOOTER_LINKS.map((link) => (
               <li key={link.href}>
                 <Link
@@ -59,7 +58,7 @@ export function Footer() {
         <Link
           href="/"
           aria-label="Kadambari home"
-          className="footer-wordmark inline-flex items-center opacity-85 transition-opacity hover:opacity-100"
+          className="footer-wordmark inline-flex items-center opacity-90 transition-opacity hover:opacity-100"
         >
           <img
             src="/images/kadambari-logo.png"
@@ -67,16 +66,15 @@ export function Footer() {
             width={689}
             height={302}
             loading="lazy"
-            className="h-14 w-auto object-contain md:h-20"
+            className="h-16 w-auto object-contain md:h-24"
           />
         </Link>
 
-        {/* Right column: Contact us + Newsletter */}
         <div className="footer-contact flex flex-col items-start md:items-end md:text-right">
-          <h2 className="font-script text-[34px] leading-none text-[#D4C08B] md:text-[40px]">
+          <h2 className="font-script text-[44px] leading-none text-[#D4C08B] md:text-[56px]">
             Contact us
           </h2>
-          <div className="mt-3 space-y-1 text-[10px] tracking-[0.04em] text-[#C4C5CB]">
+          <div className="mt-4 space-y-2 text-[14px] tracking-[0.03em] text-[#C4C5CB] md:text-[15px]">
             <p>
               <a
                 href="mailto:rashantha.devanesan@gmail.com"
@@ -85,7 +83,7 @@ export function Footer() {
                 rashantha.devanesan@gmail.com
               </a>
             </p>
-            <p className="flex flex-wrap gap-3 md:justify-end">
+            <p className="flex flex-wrap gap-4 md:justify-end">
               <a
                 href="https://www.instagram.com/kadambarijewels/"
                 target="_blank"
@@ -107,13 +105,13 @@ export function Footer() {
 
           <form
             onSubmit={handleSubmit}
-            className="mt-6 w-full max-w-[260px]"
+            className="mt-8 w-full max-w-[340px]"
             aria-label="Email newsletter sign-up"
           >
-            <p className="mb-2 text-[9px] tracking-[0.14em] text-[#C4C5CB]/85 uppercase">
+            <p className="mb-2.5 text-[12px] tracking-[0.14em] text-[#C4C5CB]/90 uppercase md:text-[13px]">
               Email newsletter sign-up
             </p>
-            <div className="flex items-center border-b border-[#C4C5CB]/40 pb-1.5 transition-colors focus-within:border-[#D4C08B]">
+            <div className="flex items-center border-b border-[#C4C5CB]/45 pb-2 transition-colors focus-within:border-[#D4C08B]">
               <input
                 type="email"
                 aria-label="Email address"
@@ -124,18 +122,18 @@ export function Footer() {
                   if (prepared) setPrepared(false);
                 }}
                 placeholder="Enter your email"
-                className="w-full bg-transparent text-[11px] text-[#FFFFFF] placeholder-[#C4C5CB]/70 focus:outline-none"
+                className="w-full bg-transparent text-[15px] text-[#FFFFFF] placeholder-[#C4C5CB]/70 focus:outline-none"
               />
               <button
                 type="submit"
                 aria-label="Subscribe to newsletter"
-                className="ml-2 text-xs text-[#D4C08B] transition-colors hover:text-[#FFFFFF] active:scale-95"
+                className="ml-3 text-lg text-[#D4C08B] transition-colors hover:text-[#FFFFFF] active:scale-95"
               >
                 →
               </button>
             </div>
             {prepared && (
-              <p role="status" className="mt-2 text-[10px] text-[#D4C08B]">
+              <p role="status" className="mt-2.5 text-[13px] text-[#D4C08B]">
                 Send the draft from your email app to request an invitation.
               </p>
             )}

@@ -957,7 +957,7 @@ html:has(dialog[open]) { overflow: hidden; }
   grid-area: portrait;
   display: block;
   justify-self: center;
-  width: min(100%, 260px);
+  width: min(100%, 380px);
   height: auto;
   object-fit: contain;
   mask-image: linear-gradient(90deg, transparent, #000 18%, #000 82%, transparent),
@@ -966,7 +966,7 @@ html:has(dialog[open]) { overflow: hidden; }
 }
 @media (width >= 768px) {
   .footer-composition {
-    grid-template-columns: minmax(0, 1fr) minmax(160px, 260px) minmax(0, 1fr);
+    grid-template-columns: minmax(0, 1fr) minmax(260px, 380px) minmax(0, 1fr);
     grid-template-areas: "directory portrait contact" "wordmark portrait contact";
   }
   .footer-wordmark { align-self: end; }
