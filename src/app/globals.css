@@ -298,21 +298,23 @@ html:has(dialog[open]) { overflow: hidden; }
   font-size: clamp(42px, 6.4vw, 94px);
 }
 
-.home-hero__modern {
+.home-hero__title > .home-hero__modern {
   top: 37%;
-  left: 0;
-  right: 0;
+  left: 6.5%;
+  right: 6.5%;
   transform: none;
-  text-align: center;
-  font-size: clamp(44px, 7.4vw, 108px);
-  letter-spacing: 0.06em;
-  word-spacing: 0.18em;
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  font-size: clamp(42px, 6.4vw, 94px);
+  letter-spacing: -0.02em;
+  word-spacing: normal;
 }
 
 .home-hero__era {
-  top: 48%;
-  left: 66%;
-  right: auto;
+  top: 49%;
+  right: 9%;
+  left: auto;
   font-size: clamp(68px, 9.2vw, 136px);
 }
 
@@ -508,12 +510,13 @@ html:has(dialog[open]) { overflow: hidden; }
     font-size: clamp(24px, 7.2vw, 42px);
   }
 
-  .home-hero__modern {
+  .home-hero__title > .home-hero__modern {
     top: 17.5%;
     left: 0;
     right: 0;
     transform: none;
-    text-align: center;
+    justify-content: center;
+    gap: 0.28em;
     font-size: clamp(23px, 6.4vw, 38px);
     letter-spacing: 0.02em;
   }

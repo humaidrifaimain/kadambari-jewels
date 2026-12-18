@@ -19,7 +19,10 @@ export function HomeHero() {
         <h1 id="home-hero-title" className="home-hero__title">
           <span className="home-hero__timeless font-script hero-type-in">Timeless</span>{" "}
           <span className="home-hero__antiquity hero-type-in">Antiquity</span>{" "}
-          <span className="home-hero__modern hero-type-in">in the modern</span>{" "}
+          <span className="home-hero__modern hero-type-in">
+            <span className="home-hero__in-the">in the</span>{" "}
+            <span className="home-hero__modern-word">modern</span>
+          </span>{" "}
           <span className="home-hero__era font-script hero-type-in">era</span>
         </h1>
 
