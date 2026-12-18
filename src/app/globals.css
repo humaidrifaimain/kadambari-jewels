@@ -626,7 +626,7 @@ html:has(dialog[open]) { overflow: hidden; }
 
 .home-showcase {
   --showcase-tile: clamp(212px, 22vw, 322px);
-  --showcase-aspect: 1.33;
+  --showcase-aspect: 1.25;
   --showcase-gap: clamp(20px, 4vw, 56px);
   margin-inline: auto;
   max-width: 1440px;

@@ -148,22 +148,31 @@ export function CollectionPageView({
           </div>
         </section>
 
-        {/* Curved Closing Banner */}
-        <CurvedBanner
-          imageSrc={meta.isArchive ? "/images/banner-archive-page.png" : "/images/banner-collection-closing.jpg"}
-          imageAlt="Preservation of imperishable beauty"
-          heightClassName="h-[250px] sm:h-[300px] md:h-[350px]"
-        >
-          <div className="max-w-[540px] space-y-1 text-center">
-            <p className="text-[12px] font-light tracking-[0.12em] text-[#FFFFFF] uppercase sm:text-[15px] md:text-[17px]">
-              THE PRESERVATION OF{" "}
-              <span className="text-[#D4C08B]">IMPERISHABLE BEAUTY</span>
-            </p>
-            <p className="text-[11px] font-light tracking-[0.14em] text-[#C4C5CB] uppercase sm:text-[13px] md:text-[15px]">
-              AN ARCHIVE OF ANTIQUE TREASURES
-            </p>
-          </div>
-        </CurvedBanner>
+        {meta.isArchive ? (
+          <section className="relative w-full overflow-hidden bg-[#070707] py-4 md:py-8">
+            <img
+              src="/images/banner-archive-page.png"
+              alt="A Treasured Past, Reborn — Kadambari antique archive pieces"
+              className="mx-auto block h-auto w-full max-w-[1488px] object-contain [mask-image:linear-gradient(90deg,transparent,black_6%,black_94%,transparent)]"
+            />
+          </section>
+        ) : (
+          <CurvedBanner
+            imageSrc="/images/banner-collection-closing.jpg"
+            imageAlt="Preservation of imperishable beauty"
+            heightClassName="h-[250px] sm:h-[300px] md:h-[350px]"
+          >
+            <div className="max-w-[540px] space-y-1 text-center">
+              <p className="text-[12px] font-light tracking-[0.12em] text-[#FFFFFF] uppercase sm:text-[15px] md:text-[17px]">
+                THE PRESERVATION OF{" "}
+                <span className="text-[#D4C08B]">IMPERISHABLE BEAUTY</span>
+              </p>
+              <p className="text-[11px] font-light tracking-[0.14em] text-[#C4C5CB] uppercase sm:text-[13px] md:text-[15px]">
+                AN ARCHIVE OF ANTIQUE TREASURES
+              </p>
+            </div>
+          </CurvedBanner>
+        )}
       </main>
 
       <Footer />

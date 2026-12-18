@@ -1,7 +1,6 @@
 import React from "react";
 import { HomeHero } from "@/components/HomeHero";
 import { Header } from "@/components/Header";
-import { CurvedBanner } from "@/components/CurvedBanner";
 import { Footer } from "@/components/Footer";
 import { HomeCollectionsCarousel } from "@/components/HomeCollectionsCarousel";
 import { HomeNewPiecesCarousel } from "@/components/HomeNewPiecesCarousel";
@@ -14,33 +13,29 @@ export default function HomePage() {
       <main>
         <HomeHero />
 
-        {/* 2. Client Option 1 Home Page Banner (smoke-faded sides, no hard borders) */}
         <section className="relative w-full overflow-hidden bg-[#070707]">
           <img
             src="/images/banner-home-option-1.png"
-            alt="A Treasured Past, Reborn — Kadambari antique heirloom necklaces"
-            className="mx-auto block h-auto w-full max-w-[1440px] object-contain [mask-image:linear-gradient(90deg,transparent,black_12%,black_88%,transparent)]"
+            alt="Antique and Vintage Jewels — Embracing the past and rooted in the present"
+            className="mx-auto block h-auto w-full max-w-[1440px] object-contain [mask-image:linear-gradient(90deg,transparent,black_10%,black_90%,transparent)]"
           />
         </section>
 
-        {/* 3. Collections of the Archive Carousel */}
         <HomeCollectionsCarousel />
 
-        {/* 4. Curved Colonnade Banner */}
-        <CurvedBanner
-          imageSrc="/images/banner-colonnade.jpg"
-          imageAlt="Classical marble colonnade with draped antique gold chains"
-        />
+        <div className="mx-auto max-w-[1320px] px-5 md:px-10" aria-hidden="true">
+          <div className="border-t border-[#C4C5CB]/20" />
+        </div>
 
-        {/* 5. New Pieces in the Gallery Carousel */}
         <HomeNewPiecesCarousel />
 
-        {/* 6. Bottom Home Page Banner */}
-        <CurvedBanner
-          imageSrc="/images/banner-home-bottom.png"
-          imageAlt="Kadambari — Antique and vintage jewels, embracing the past and rooted in the present"
-          heightClassName="h-[260px] sm:h-[340px] md:h-[420px]"
-        />
+        <section className="relative w-full overflow-hidden bg-[#070707] py-4 md:py-8">
+          <img
+            src="/images/banner-home-bottom.png"
+            alt="A stunning and rare selection of silver jewellery created to be timeless and elegant."
+            className="mx-auto block h-auto w-full max-w-[1488px] object-contain [mask-image:linear-gradient(90deg,transparent,black_6%,black_94%,transparent)]"
+          />
+        </section>
       </main>
 
       <Footer />

@@ -59,7 +59,6 @@ export function ProductDetailClient({
             slug={product.slug}
             title={fullDisplayTitle}
             images={product.gallery}
-            closeCrop={product.slug === "athenas-medallion-necklace"}
           />
         </div>
 

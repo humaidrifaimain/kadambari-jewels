@@ -105,9 +105,10 @@ export function HomeShowcase({ kind, items, initialIndex = 0 }: ShowcaseProps) {
         {Array.from({ length: 9 }, (_, i) => position + i - 4).map((slot) => {
           const offset = slot - position;
           if (count === 1 && offset !== 0) return null;
+          if (count <= 4 && offset === -2) return null;
           const item = at(items, slot);
           const current = offset === 0;
-          const preview = Math.abs(offset) <= Math.min(count - 1, 2) && !(count === 4 && offset === -2);
+          const preview = Math.abs(offset) <= Math.min(count - 1, 2);
           return (
             <div className="home-showcase__slide" data-offset={offset} key={slot}>
               <PieceImageTransition slug={current ? item.pieceSlug : undefined}>

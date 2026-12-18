@@ -27,7 +27,7 @@ export const COLLECTIONS: CollectionMeta[] = [
     description:
       "Silk Road heirloom adornments wrought in hammered 22K gold, carnelian, and ancient turquoise.",
     heroImage: "/images/connoisseur-pedestal.jpg",
-    portraitImage: "/images/portrait-central-asia.jpg",
+    portraitImage: "/images/kj-products/7.jpg",
   },
   {
     slug: "south-asia",
@@ -38,7 +38,7 @@ export const COLLECTIONS: CollectionMeta[] = [
     description:
       "Royal courtly treasures featuring uncut emeralds, Basra pearls, and intricate Kundan and filigree work.",
     heroImage: "/images/connoisseur-pedestal.jpg",
-    portraitImage: "/images/portrait-south-asia.jpg",
+    portraitImage: "/images/kj-products/6.jpg",
   },
   {
     slug: "east-asia",
@@ -49,7 +49,7 @@ export const COLLECTIONS: CollectionMeta[] = [
     description:
       "Imperial jade, carved filigree gold, and heirloom ornaments preserved from dynastic ateliers.",
     heroImage: "/images/connoisseur-pedestal.jpg",
-    portraitImage: "/images/portrait-east-asia.jpg",
+    portraitImage: "/images/kj-products/12.jpg",
   },
   {
     slug: "connoisseurs-collection",
@@ -60,7 +60,7 @@ export const COLLECTIONS: CollectionMeta[] = [
     description:
       "Gold filigree, carved cameos, and rare stones, selected for the most discerning eye.",
     heroImage: "/images/connoisseur-pedestal-hero.jpg",
-    portraitImage: "/images/connoisseur-pedestal-hero.jpg",
+    portraitImage: "/images/kj-products/17.jpg",
   },
   {
     slug: "sold-archive",
@@ -71,7 +71,7 @@ export const COLLECTIONS: CollectionMeta[] = [
     description:
       "A permanent record of museum-grade pieces that have found private collections around the world.",
     heroImage: "/images/hero-sold-archive.jpg",
-    portraitImage: "/images/portrait-central-asia.jpg",
+    portraitImage: "/images/kj-products/19.jpg",
     isArchive: true,
   },
 ];

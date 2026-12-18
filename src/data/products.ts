@@ -39,9 +39,9 @@ export const PRODUCTS: Product[] = [
     stock: 1,
     sold: false,
     isNew: true,
-    image: "/images/product-byzantine-amulet.jpg",
+    image: "/images/kj-products/1.jpg",
     gallery: [
-      "/images/product-byzantine-amulet.jpg",
+      "/images/kj-products/1.jpg",
     ],
     specs: {
       origin: "Eastern Mediterranean / Antique",
@@ -61,9 +61,9 @@ export const PRODUCTS: Product[] = [
     collection: "connoisseurs-collection",
     stock: 1,
     sold: false,
-    image: "/images/product-heirloom-choker.jpg",
+    image: "/images/kj-products/18.jpg",
     gallery: [
-      "/images/product-heirloom-choker.jpg",
+      "/images/kj-products/18.jpg",
     ],
     specs: {
       origin: "South Asia / Royal Atelier",
@@ -83,9 +83,9 @@ export const PRODUCTS: Product[] = [
     collection: "connoisseurs-collection",
     stock: 1,
     sold: false,
-    image: "/images/product-signet-ring.jpg",
+    image: "/images/kj-products/2.jpg",
     gallery: [
-      "/images/product-signet-ring.jpg",
+      "/images/kj-products/2.jpg",
     ],
     specs: {
       origin: "Central Asia / Antique",
@@ -105,9 +105,9 @@ export const PRODUCTS: Product[] = [
     collection: "connoisseurs-collection",
     stock: 1,
     sold: false,
-    image: "/images/product-helenic-pendants.jpg",
+    image: "/images/kj-products/4.jpg",
     gallery: [
-      "/images/product-helenic-pendants.jpg",
+      "/images/kj-products/4.jpg",
     ],
     specs: {
       origin: "Aegean / Classical Revival",
@@ -127,9 +127,9 @@ export const PRODUCTS: Product[] = [
     collection: "connoisseurs-collection",
     stock: 1,
     sold: false,
-    image: "/images/product-mughal-rosette.jpg",
+    image: "/images/kj-products/6.jpg",
     gallery: [
-      "/images/product-mughal-rosette.jpg",
+      "/images/kj-products/6.jpg",
     ],
     specs: {
       origin: "Northern India / Imperial Court",
@@ -149,9 +149,9 @@ export const PRODUCTS: Product[] = [
     collection: "connoisseurs-collection",
     stock: 1,
     sold: false,
-    image: "/images/product-temple-cuff.jpg",
+    image: "/images/kj-products/9.jpg",
     gallery: [
-      "/images/product-temple-cuff.jpg",
+      "/images/kj-products/9.jpg",
     ],
     specs: {
       origin: "Southern India / Temple Atelier",
@@ -172,9 +172,9 @@ export const PRODUCTS: Product[] = [
     stock: 1,
     sold: false,
     isNew: true,
-    image: "/images/product-medallion-ruby.jpg",
+    image: "/images/kj-products/17.jpg",
     gallery: [
-      "/images/product-medallion-ruby.jpg",
+      "/images/kj-products/17.jpg",
     ],
     specs: {
       origin: "Mediterranean / Connoisseur Archive",
@@ -194,9 +194,9 @@ export const PRODUCTS: Product[] = [
     collection: "connoisseurs-collection",
     stock: 1,
     sold: false,
-    image: "/images/product-antique-collar.jpg",
+    image: "/images/kj-products/11.jpg",
     gallery: [
-      "/images/product-antique-collar.jpg",
+      "/images/kj-products/11.jpg",
     ],
     specs: {
       origin: "South Asia / Antique",
@@ -221,12 +221,9 @@ export const PRODUCTS: Product[] = [
     stock: 1,
     sold: false,
     isNew: true,
-    image: "/images/product-athena-main.jpg",
+    image: "/images/kj-products/15.jpg",
     gallery: [
-      "/images/product-athena-main.jpg",
-      "/images/product-athena-thumb-1.jpg",
-      "/images/product-athena-thumb-2.jpg",
-      "/images/product-athena-thumb-3.jpg",
+      "/images/kj-products/15.jpg",
     ],
     specs: {
       origin: "South Asia / Antique",
@@ -247,9 +244,9 @@ export const PRODUCTS: Product[] = [
     stock: 1,
     sold: false,
     isNew: true,
-    image: "/images/product-cameo-pendant.jpg",
+    image: "/images/kj-products/3.jpg",
     gallery: [
-      "/images/product-cameo-pendant.jpg",
+      "/images/kj-products/3.jpg",
     ],
     specs: {
       origin: "South Asia / Colonial Atelier",
@@ -268,9 +265,9 @@ export const PRODUCTS: Product[] = [
     collection: "south-asia",
     stock: 1,
     sold: false,
-    image: "/images/product-antique-collar.jpg",
+    image: "/images/kj-products/13.jpg",
     gallery: [
-      "/images/product-antique-collar.jpg",
+      "/images/kj-products/13.jpg",
     ],
     specs: {
       origin: "Deccan Plateau / South Asia",
@@ -289,9 +286,9 @@ export const PRODUCTS: Product[] = [
     collection: "south-asia",
     stock: 1,
     sold: false,
-    image: "/images/product-helenic-pendants.jpg",
+    image: "/images/kj-products/14.jpg",
     gallery: [
-      "/images/product-helenic-pendants.jpg",
+      "/images/kj-products/14.jpg",
     ],
     specs: {
       origin: "Jaipur / Rajasthan",
@@ -310,9 +307,9 @@ export const PRODUCTS: Product[] = [
     collection: "south-asia",
     stock: 1,
     sold: false,
-    image: "/images/product-temple-cuff.jpg",
+    image: "/images/kj-products/16.jpg",
     gallery: [
-      "/images/product-temple-cuff.jpg",
+      "/images/kj-products/16.jpg",
     ],
     specs: {
       origin: "Thanjavur / South India",
@@ -331,9 +328,9 @@ export const PRODUCTS: Product[] = [
     collection: "south-asia",
     stock: 1,
     sold: false,
-    image: "/images/product-heirloom-choker.jpg",
+    image: "/images/kj-products/19.jpg",
     gallery: [
-      "/images/product-heirloom-choker.jpg",
+      "/images/kj-products/19.jpg",
     ],
     specs: {
       origin: "Hyderabad / South Asia",
@@ -352,9 +349,9 @@ export const PRODUCTS: Product[] = [
     collection: "south-asia",
     stock: 1,
     sold: false,
-    image: "/images/product-byzantine-amulet.jpg",
+    image: "/images/kj-products/12.jpg",
     gallery: [
-      "/images/product-byzantine-amulet.jpg",
+      "/images/kj-products/12.jpg",
     ],
     specs: {
       origin: "Mysore / South India",
@@ -373,9 +370,9 @@ export const PRODUCTS: Product[] = [
     collection: "south-asia",
     stock: 1,
     sold: false,
-    image: "/images/product-filigree-bangle.jpg",
+    image: "/images/kj-products/7.jpg",
     gallery: [
-      "/images/product-filigree-bangle.jpg",
+      "/images/kj-products/7.jpg",
     ],
     specs: {
       origin: "Varanasi / Northern India",
@@ -399,9 +396,9 @@ export const PRODUCTS: Product[] = [
     stock: 1,
     sold: false,
     isNew: true,
-    image: "/images/product-signet-ring.jpg",
+    image: "/images/kj-products/5.jpg",
     gallery: [
-      "/images/product-signet-ring.jpg",
+      "/images/kj-products/5.jpg",
     ],
     specs: {
       origin: "Samarkand / Silk Road",
@@ -420,9 +417,9 @@ export const PRODUCTS: Product[] = [
     collection: "central-asia",
     stock: 1,
     sold: false,
-    image: "/images/product-mughal-rosette.jpg",
+    image: "/images/kj-products/7.jpg",
     gallery: [
-      "/images/product-mughal-rosette.jpg",
+      "/images/kj-products/7.jpg",
     ],
     specs: {
       origin: "Bukhara / Central Asia",
@@ -441,9 +438,9 @@ export const PRODUCTS: Product[] = [
     collection: "central-asia",
     stock: 1,
     sold: false,
-    image: "/images/product-temple-cuff.jpg",
+    image: "/images/kj-products/8.jpg",
     gallery: [
-      "/images/product-temple-cuff.jpg",
+      "/images/kj-products/8.jpg",
     ],
     specs: {
       origin: "Khiva / Uzbekistan",
@@ -462,9 +459,9 @@ export const PRODUCTS: Product[] = [
     collection: "central-asia",
     stock: 1,
     sold: false,
-    image: "/images/product-byzantine-amulet.jpg",
+    image: "/images/kj-products/14.jpg",
     gallery: [
-      "/images/product-byzantine-amulet.jpg",
+      "/images/kj-products/14.jpg",
     ],
     specs: {
       origin: "Merv / Silk Road",
@@ -483,9 +480,9 @@ export const PRODUCTS: Product[] = [
     collection: "central-asia",
     stock: 1,
     sold: false,
-    image: "/images/product-helenic-pendants.jpg",
+    image: "/images/kj-products/2.jpg",
     gallery: [
-      "/images/product-helenic-pendants.jpg",
+      "/images/kj-products/2.jpg",
     ],
     specs: {
       origin: "Kashgar / Silk Road",
@@ -504,9 +501,9 @@ export const PRODUCTS: Product[] = [
     collection: "central-asia",
     stock: 1,
     sold: false,
-    image: "/images/product-antique-collar.jpg",
+    image: "/images/kj-products/11.jpg",
     gallery: [
-      "/images/product-antique-collar.jpg",
+      "/images/kj-products/11.jpg",
     ],
     specs: {
       origin: "Fergana Valley / Central Asia",
@@ -525,9 +522,9 @@ export const PRODUCTS: Product[] = [
     collection: "central-asia",
     stock: 1,
     sold: false,
-    image: "/images/product-filigree-bangle.jpg",
+    image: "/images/kj-products/19.jpg",
     gallery: [
-      "/images/product-filigree-bangle.jpg",
+      "/images/kj-products/19.jpg",
     ],
     specs: {
       origin: "Bactria / Central Asia",
@@ -550,9 +547,9 @@ export const PRODUCTS: Product[] = [
     collection: "east-asia",
     stock: 1,
     sold: false,
-    image: "/images/product-byzantine-amulet.jpg",
+    image: "/images/kj-products/12.jpg",
     gallery: [
-      "/images/product-byzantine-amulet.jpg",
+      "/images/kj-products/12.jpg",
     ],
     specs: {
       origin: "Kyoto / East Asia",
@@ -571,9 +568,9 @@ export const PRODUCTS: Product[] = [
     collection: "east-asia",
     stock: 1,
     sold: false,
-    image: "/images/product-heirloom-choker.jpg",
+    image: "/images/kj-products/13.jpg",
     gallery: [
-      "/images/product-heirloom-choker.jpg",
+      "/images/kj-products/13.jpg",
     ],
     specs: {
       origin: "Beijing / East Asia",
@@ -592,9 +589,9 @@ export const PRODUCTS: Product[] = [
     collection: "east-asia",
     stock: 1,
     sold: false,
-    image: "/images/product-signet-ring.jpg",
+    image: "/images/kj-products/10.jpg",
     gallery: [
-      "/images/product-signet-ring.jpg",
+      "/images/kj-products/10.jpg",
     ],
     specs: {
       origin: "Seoul / East Asia",
@@ -613,9 +610,9 @@ export const PRODUCTS: Product[] = [
     collection: "east-asia",
     stock: 1,
     sold: false,
-    image: "/images/product-temple-cuff.jpg",
+    image: "/images/kj-products/4.jpg",
     gallery: [
-      "/images/product-temple-cuff.jpg",
+      "/images/kj-products/4.jpg",
     ],
     specs: {
       origin: "Xi'an / East Asia",
@@ -634,9 +631,9 @@ export const PRODUCTS: Product[] = [
     collection: "east-asia",
     stock: 1,
     sold: false,
-    image: "/images/product-helenic-pendants.jpg",
+    image: "/images/kj-products/9.jpg",
     gallery: [
-      "/images/product-helenic-pendants.jpg",
+      "/images/kj-products/9.jpg",
     ],
     specs: {
       origin: "Suzhou / East Asia",
@@ -655,9 +652,9 @@ export const PRODUCTS: Product[] = [
     collection: "east-asia",
     stock: 1,
     sold: false,
-    image: "/images/product-cameo-pendant.jpg",
+    image: "/images/kj-products/16.jpg",
     gallery: [
-      "/images/product-cameo-pendant.jpg",
+      "/images/kj-products/16.jpg",
     ],
     specs: {
       origin: "Nanjing / East Asia",
@@ -676,9 +673,9 @@ export const PRODUCTS: Product[] = [
     collection: "east-asia",
     stock: 1,
     sold: false,
-    image: "/images/product-filigree-bangle.jpg",
+    image: "/images/kj-products/18.jpg",
     gallery: [
-      "/images/product-filigree-bangle.jpg",
+      "/images/kj-products/18.jpg",
     ],
     specs: {
       origin: "Edo / Japan",
@@ -701,9 +698,9 @@ export const PRODUCTS: Product[] = [
     collection: "connoisseurs-collection",
     stock: 0,
     sold: true,
-    image: "/images/product-antique-collar.jpg",
+    image: "/images/kj-products/6.jpg",
     gallery: [
-      "/images/product-antique-collar.jpg",
+      "/images/kj-products/6.jpg",
     ],
     specs: {
       origin: "Levant / Private Archive",
@@ -722,9 +719,9 @@ export const PRODUCTS: Product[] = [
     collection: "south-asia",
     stock: 0,
     sold: true,
-    image: "/images/product-medallion-ruby.jpg",
+    image: "/images/kj-products/17.jpg",
     gallery: [
-      "/images/product-medallion-ruby.jpg",
+      "/images/kj-products/17.jpg",
     ],
     specs: {
       origin: "South Asia / Private Archive",
@@ -743,9 +740,9 @@ export const PRODUCTS: Product[] = [
     collection: "central-asia",
     stock: 0,
     sold: true,
-    image: "/images/product-signet-ring.jpg",
+    image: "/images/kj-products/15.jpg",
     gallery: [
-      "/images/product-signet-ring.jpg",
+      "/images/kj-products/15.jpg",
     ],
     specs: {
       origin: "Mediterranean / Private Archive",
@@ -764,9 +761,9 @@ export const PRODUCTS: Product[] = [
     collection: "south-asia",
     stock: 0,
     sold: true,
-    image: "/images/product-mughal-rosette.jpg",
+    image: "/images/kj-products/3.jpg",
     gallery: [
-      "/images/product-mughal-rosette.jpg",
+      "/images/kj-products/3.jpg",
     ],
     specs: {
       origin: "Rajasthan / Private Archive",
