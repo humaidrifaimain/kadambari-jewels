@@ -205,12 +205,18 @@ html:has(dialog[open]) { overflow: hidden; }
   width: 100%;
   max-width: none;
   --home-hero-height: max(560px, calc(100svh - 96px));
-  --home-portrait-width: min(36vw, calc(var(--home-hero-height) * 0.56));
-  --home-portrait-top: calc(var(--home-hero-height) * 0.03);
   height: var(--home-hero-height);
   min-height: var(--home-hero-height);
   margin-inline: auto;
-  background: radial-gradient(ellipse at 52% 45%, #171410 0%, var(--bg-primary) 68%);
+  background: radial-gradient(ellipse at 50% 45%, #171410 0%, var(--bg-primary) 68%);
+}
+
+.home-hero__stage {
+  position: relative;
+  width: 100%;
+  max-width: 1440px;
+  height: 100%;
+  margin-inline: auto;
 }
 
 .home-hero::before,
@@ -234,18 +240,22 @@ html:has(dialog[open]) { overflow: hidden; }
 .home-hero__portrait {
   position: absolute;
   z-index: 2;
-  width: var(--home-portrait-width);
-  left: 51%;
-  top: var(--home-portrait-top);
+  left: 50%;
+  bottom: 0;
+  height: 93%;
+  width: auto;
   transform: translateX(-50%);
   pointer-events: none;
 }
 
 .home-hero__portrait img {
   display: block;
-  width: 100%;
-  height: auto;
-  mask-image: linear-gradient(180deg, #000 84%, transparent 100%);
+  height: 100%;
+  width: auto;
+  max-width: none;
+  object-fit: contain;
+  object-position: bottom center;
+  mask-image: linear-gradient(180deg, #000 88%, transparent 100%);
 }
 
 .home-hero__title {
@@ -271,34 +281,36 @@ html:has(dialog[open]) { overflow: hidden; }
   color: var(--text-primary);
   font-family: var(--font-buenard), "Buenard", Georgia, serif;
   font-weight: 400;
-  letter-spacing: -0.03em;
+  letter-spacing: -0.02em;
   text-transform: uppercase;
   text-shadow: 0 2px 18px #070707;
 }
 
 .home-hero__timeless {
-  top: 14%;
-  left: 3%;
-  font-size: clamp(72px, 11vw, 156px);
+  top: 13%;
+  left: 3.5%;
+  font-size: clamp(64px, 8.6vw, 126px);
 }
 
 .home-hero__antiquity {
-  top: 21%;
-  right: 3%;
-  font-size: clamp(40px, 7.1vw, 102px);
+  top: 19%;
+  right: 3.5%;
+  font-size: clamp(38px, 5.4vw, 78px);
 }
 
 .home-hero__modern {
   top: 39%;
   left: 50%;
   transform: translateX(-50%);
-  font-size: clamp(38px, 8.2vw, 114px);
+  font-size: clamp(38px, 6.2vw, 90px);
+  letter-spacing: 0.04em;
 }
 
 .home-hero__era {
   top: 52%;
-  left: 69%;
-  font-size: clamp(60px, 9.6vw, 134px);
+  right: 11%;
+  left: auto;
+  font-size: clamp(62px, 8.2vw, 120px);
 }
 
 .home-hero__caption {
@@ -470,41 +482,44 @@ html:has(dialog[open]) { overflow: hidden; }
     min-height: var(--home-hero-height);
   }
   .home-hero__portrait {
-    width: min(86%, 410px);
-    top: 29%;
+    height: 67%;
+    width: auto;
+    bottom: 0;
     left: 50%;
   }
   .home-hero__portrait img {
-    mask-image: linear-gradient(180deg, #000 82%, transparent 100%);
+    height: 100%;
+    width: auto;
+    mask-image: linear-gradient(180deg, #000 84%, transparent 100%);
   }
 
   .home-hero__timeless {
     top: 3.5%;
     left: 6%;
-    font-size: clamp(56px, 16vw, 94px);
+    font-size: clamp(50px, 14.5vw, 84px);
   }
 
   .home-hero__antiquity {
-    top: 12.5%;
-    right: 7%;
-    font-size: clamp(29px, 9vw, 55px);
+    top: 11%;
+    right: 6%;
+    font-size: clamp(26px, 8vw, 48px);
   }
 
   .home-hero__modern {
-    top: 18.4%;
-    left: 6%;
-    transform: none;
-    font-size: clamp(27px, 8.1vw, 53px);
+    top: 18%;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: clamp(26px, 8vw, 48px);
   }
 
   .home-hero__era {
-    top: 21.7%;
+    top: 23.5%;
     right: 8%;
     left: auto;
-    font-size: clamp(43px, 13vw, 83px);
+    font-size: clamp(40px, 12vw, 72px);
   }
 
-  .home-hero__caption { justify-content: center; bottom: 10%; }
+  .home-hero__caption { justify-content: center; bottom: 6%; }
   .home-hero__caption p { display: none; }
 
   .collection-hero {
@@ -924,16 +939,16 @@ html:has(dialog[open]) { overflow: hidden; }
   grid-area: portrait;
   display: block;
   justify-self: center;
-  width: min(100%, 214px);
+  width: min(100%, 260px);
   height: auto;
   object-fit: contain;
-  mask-image: linear-gradient(90deg, transparent, #000 13%, #000 87%, transparent),
-    linear-gradient(180deg, transparent, #000 11%, #000 89%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 18%, #000 82%, transparent),
+    linear-gradient(180deg, transparent, #000 12%, #000 84%, transparent);
   mask-composite: intersect;
 }
 @media (width >= 768px) {
   .footer-composition {
-    grid-template-columns: minmax(0, 1fr) minmax(140px, 214px) minmax(0, 1fr);
+    grid-template-columns: minmax(0, 1fr) minmax(160px, 260px) minmax(0, 1fr);
     grid-template-areas: "directory portrait contact" "wordmark portrait contact";
   }
   .footer-wordmark { align-self: end; }

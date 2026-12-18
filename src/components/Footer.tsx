@@ -48,11 +48,11 @@ export function Footer() {
         </div>
 
         <img
-          src="/images/footer-bust.jpg"
+          src="/images/footer-trio.jpg"
           width={864}
           height={1152}
           loading="lazy"
-          alt="Marble bust crowned with antique gold laurel leaves"
+          alt="Three models wearing Kadambari antique silver heirloom jewelry"
           className="footer-portrait"
         />
 
