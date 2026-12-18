@@ -304,8 +304,9 @@ html:has(dialog[open]) { overflow: hidden; }
   right: 0;
   transform: none;
   text-align: center;
-  font-size: clamp(42px, 6.8vw, 98px);
-  letter-spacing: 0.02em;
+  font-size: clamp(44px, 7.4vw, 108px);
+  letter-spacing: 0.06em;
+  word-spacing: 0.18em;
 }
 
 .home-hero__era {
